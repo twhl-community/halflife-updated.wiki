@@ -1,5 +1,9 @@
 ## Changes in V1.0.0
 
+Project changes:
+* Added project files for Visual Studio 2017 and Visual Studio 2019
+* Removed project files for Visual Studio 2010
+
 Fixes that were added by Valve to the game but not the SDK:
 * Fixed crash when switching back to last item when item was removed (halflife issue [[#1815|https://github.com/ValveSoftware/halflife/issues/1815]])
 * Implement cl_autowepswitch cvar (halflife issues [[#169|https://github.com/ValveSoftware/halflife/issues/169]] and [[#2749|https://github.com/ValveSoftware/halflife/issues/2749]])
@@ -15,6 +19,7 @@ Fixes that were added by Valve to the game but not the SDK:
 * Fixed autoaim angles not resetting if autoaim is disabled while aiming at a target (halflife issue [[#966|https://github.com/ValveSoftware/halflife/issues/966]])
 
 Fixes that have been reported but not yet fixed in the original game:
+* Updated codebase to use correct functions to allow compilation with newer versions of Visual Studio
 * Added null check to bullsquid spit attack animation event to prevent crash if enemy pointer is cleared between animation start and animation event occurrence (halflife issue [[#2834|https://github.com/ValveSoftware/halflife/issues/2834]])
 * Changed CRpgRocket m_pLauncher to EHANDLE (halflife issue [[#1719|https://github.com/ValveSoftware/halflife/issues/1719]])
 * Fixed chainsaw crowbar effect when hitting corpse (halflife issue [[#2590|https://github.com/ValveSoftware/halflife/issues/2590]])
