@@ -1,3 +1,7 @@
+## Prerequisites
+
+Half-Life Updated is currently available only on Windows. The system requirements are the same as Half-Life itself.
+
 ## Installing Half-Life Updated
 
 1. Install the Visual Studio 2019 re-distributable. You can find it [[here|https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0]]. Make sure to install the x86 version. The re-distributable for 2019 is also used for several other versions, this should be noted on the download page.
