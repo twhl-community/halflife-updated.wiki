@@ -1,0 +1,31 @@
+## Changes in V1.0.0
+
+Fixes that were added by Valve to the game but not the SDK:
+* Fixed crash when switching back to last item when item was removed (halflife issue [[#1815|https://github.com/ValveSoftware/halflife/issues/1815]])
+* Implement cl_autowepswitch cvar (halflife issues [[#169|https://github.com/ValveSoftware/halflife/issues/169]] and [[#2749|https://github.com/ValveSoftware/halflife/issues/2749]])
+* Fixed MP5 using wrong spread values for multiplayer and singleplayer (halflife issue [[#2095|https://github.com/ValveSoftware/halflife/issues/2095]])
+* Fixed not being able to reload weapons after loading a save game (halflife issue [[#1707|https://github.com/ValveSoftware/halflife/issues/1707]])
+* Use fps-independent frametime for NPC pitch & yaw adjustments (halflife issue [[#2458|https://github.com/ValveSoftware/halflife/issues/2458]])
+* Multiple fixes for halflife issue [[#617|https://github.com/ValveSoftware/halflife/issues/617]]:
+    * Fixed shotgun pump sound not playing when holding down attack or when shooting last shell
+    * Fixed Python repeatedly playing dry fire sound & glitching animation when holding primary attack with empty magazine
+    * Fixed RPG empty sound playing constantly
+    * Fixed Tripmine weapon appearing zoomed in
+* Fixed weapon being left behind when picking up ammo from it (halflife issue [[#3027|https://github.com/ValveSoftware/halflife/issues/3027]])
+* Fixed autoaim angles not resetting if autoaim is disabled while aiming at a target (halflife issue [[#966|https://github.com/ValveSoftware/halflife/issues/966]])
+
+Fixes that have been reported but not yet fixed in the original game:
+* Added null check to bullsquid spit attack animation event to prevent crash if enemy pointer is cleared between animation start and animation event occurrence (halflife issue [[#2834|https://github.com/ValveSoftware/halflife/issues/2834]])
+* Changed CRpgRocket m_pLauncher to EHANDLE (halflife issue [[#1719|https://github.com/ValveSoftware/halflife/issues/1719]])
+* Fixed chainsaw crowbar effect when hitting corpse (halflife issue [[#2590|https://github.com/ValveSoftware/halflife/issues/2590]])
+* Fixed server not staying in sync with client when handling weapon attack times (halflife issue [[#1621|https://github.com/ValveSoftware/halflife/issues/1621]])
+* Fixed m_rawinput 1 getting mouse stuck in box (halflife issue [[#1377|https://github.com/ValveSoftware/halflife/issues/1377]])
+* Fixed gauss gun beams having wrong color and brightness compared to WON (halflife issue [[#2865|https://github.com/ValveSoftware/halflife/issues/2865]])
+* Fixed mp5 autoswitching when primary ammo is depleted, even if player still has secondary ammo (halflife issue [[#3001|https://github.com/ValveSoftware/halflife/issues/3001]])
+* Always return m_iSecondaryAmmoType from CBasePlayerWeapon::SecondaryAmmoIndex (halflife issue [[#3029|https://github.com/ValveSoftware/halflife/issues/3029]])
+* Stop controlling func_tank on disconnect (prevents crashes) (halflife issue [[#2594|https://github.com/ValveSoftware/halflife/issues/2594]])
+* Fixed egon creating fake beam when holding secondary attack key (halflife issue [[#2612|https://github.com/ValveSoftware/halflife/issues/2612]])
+* Fixed Egon looping fire sound playing twice sometimes (halflife issue [[#1750|https://github.com/ValveSoftware/halflife/issues/1750]])
+* Fixed weapon prediction allowing multiple reload actions instead of just one (halflife issue [[#2301|https://github.com/ValveSoftware/halflife/issues/2301]])
+* Use MAX_WEAPONS for array of weapons (halflife issue [[#3030|https://github.com/ValveSoftware/halflife/issues/3030]])
+* The player view entity is now restored after loading a save game, which allows trigger_camera entities to work properly if you save while they're active (halflife issue [[#3031|https://github.com/ValveSoftware/halflife/issues/3031]])
