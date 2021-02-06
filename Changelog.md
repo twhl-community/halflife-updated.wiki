@@ -15,8 +15,6 @@ Fixes that were added by Valve to the game but not the SDK:
     * Fixed Python repeatedly playing dry fire sound
     * Fixed RPG empty sound playing constantly
     * Fixed Tripmine weapon appearing zoomed in
-* Fixed weapon being left behind when picking up ammo from it (halflife issue [[#3027|https://github.com/ValveSoftware/halflife/issues/3027]])
-* Fixed autoaim angles not resetting if autoaim is disabled while aiming at a target (halflife issue [[#966|https://github.com/ValveSoftware/halflife/issues/966]])
 
 Fixes that have been reported but not yet fixed in the original game:
 * Updated codebase to use correct functions to allow compilation with newer versions of Visual Studio
@@ -34,4 +32,6 @@ Fixes that have been reported but not yet fixed in the original game:
 * Fixed weapon prediction allowing multiple reload actions instead of just one (halflife issue [[#2301|https://github.com/ValveSoftware/halflife/issues/2301]])
 * Use MAX_WEAPONS for array of weapons (halflife issue [[#3030|https://github.com/ValveSoftware/halflife/issues/3030]])
 * The player view entity is now restored after loading a save game, which allows trigger_camera entities to work properly if you save while they're active (halflife issue [[#3031|https://github.com/ValveSoftware/halflife/issues/3031]])
-* * Fixed Python glitching animation when holding primary attack with empty magazine
+* Fixed Python glitching animation when holding primary attack with empty magazine
+* Fixed weapon being left behind when picking up ammo from it (halflife issue [[#3027|https://github.com/ValveSoftware/halflife/issues/3027]])
+* Fixed autoaim angles not resetting if autoaim is disabled while aiming at a target (halflife issue [[#966|https://github.com/ValveSoftware/halflife/issues/966]])
