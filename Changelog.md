@@ -12,7 +12,7 @@ Fixes that were added by Valve to the game but not the SDK:
 * Use fps-independent frametime for NPC pitch & yaw adjustments (halflife issue [[#2458|https://github.com/ValveSoftware/halflife/issues/2458]])
 * Multiple fixes for halflife issue [[#617|https://github.com/ValveSoftware/halflife/issues/617]]:
     * Fixed shotgun pump sound not playing when holding down attack or when shooting last shell
-    * Fixed Python repeatedly playing dry fire sound & glitching animation when holding primary attack with empty magazine
+    * Fixed Python repeatedly playing dry fire sound
     * Fixed RPG empty sound playing constantly
     * Fixed Tripmine weapon appearing zoomed in
 * Fixed weapon being left behind when picking up ammo from it (halflife issue [[#3027|https://github.com/ValveSoftware/halflife/issues/3027]])
@@ -34,3 +34,4 @@ Fixes that have been reported but not yet fixed in the original game:
 * Fixed weapon prediction allowing multiple reload actions instead of just one (halflife issue [[#2301|https://github.com/ValveSoftware/halflife/issues/2301]])
 * Use MAX_WEAPONS for array of weapons (halflife issue [[#3030|https://github.com/ValveSoftware/halflife/issues/3030]])
 * The player view entity is now restored after loading a save game, which allows trigger_camera entities to work properly if you save while they're active (halflife issue [[#3031|https://github.com/ValveSoftware/halflife/issues/3031]])
+* * Fixed Python glitching animation when holding primary attack with empty magazine
