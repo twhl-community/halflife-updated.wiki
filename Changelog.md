@@ -19,7 +19,7 @@ Fixes that were added by Valve to the game but not the SDK:
 Fixes that have been reported but not yet fixed in the original game:
 * Updated codebase to use correct functions to allow compilation with newer versions of Visual Studio
 * Added null check to bullsquid spit attack animation event to prevent crash if enemy pointer is cleared between animation start and animation event occurrence (halflife issue [[#2834|https://github.com/ValveSoftware/halflife/issues/2834]])
-* Changed CRpgRocket m_pLauncher to EHANDLE (halflife issue [[#1719|https://github.com/ValveSoftware/halflife/issues/1719]])
+* Fixed a bug that could cause a crash if an RPG weapon were removed from a player while a rocket fired from it is in flight (halflife issue [[#1719|https://github.com/ValveSoftware/halflife/issues/1719]])
 * Fixed chainsaw crowbar effect when hitting corpse (halflife issue [[#2590|https://github.com/ValveSoftware/halflife/issues/2590]])
 * Fixed server not staying in sync with client when handling weapon attack times (halflife issue [[#1621|https://github.com/ValveSoftware/halflife/issues/1621]])
 * Fixed m_rawinput 1 getting mouse stuck in box (halflife issue [[#1377|https://github.com/ValveSoftware/halflife/issues/1377]])
