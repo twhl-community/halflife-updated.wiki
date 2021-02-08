@@ -1,4 +1,12 @@
-## Changes in V1.0.0
+## Changes in V1.0.0 Beta 002
+
+* Re-implemented view roll (halflife issue [[#1544|https://github.com/ValveSoftware/halflife/issues/1544]])
+    * Cvars `cl_rollangle` (maximum roll angle) and `cl_rollspeed` (roll speed) control this feature, and can be changed in the Multiplayer Advanced dialog
+* Re-implemented view model tilt (halflife issue [[#1544|https://github.com/ValveSoftware/halflife/issues/1544]])
+    * Cvar `cl_bobtilt` controls this feature (default off), and can be changed in the Multiplayer Advanced dialog
+* Fixed Egon gun beam colors being too bright (halflife issue [[#3033|https://github.com/ValveSoftware/halflife/issues/3033]])
+
+## Changes in V1.0.0 Beta 001
 
 Project changes:
 * Added project files for Visual Studio 2017 and Visual Studio 2019
