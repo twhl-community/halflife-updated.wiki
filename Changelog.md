@@ -1,6 +1,7 @@
 ## Changes in V1.0.0 Beta 003
 
 * Made scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [[#2982|https://github.com/ValveSoftware/halflife/issues/2982]]) (Thanks NongBenz)
+* Fixed Human Grunt shotgun damage not using correct skill values (halflife issue [[#3046|https://github.com/ValveSoftware/halflife/issues/3046]])
 
 ## Changes in V1.0.0 Beta 002
 
