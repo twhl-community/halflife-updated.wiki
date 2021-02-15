@@ -1,3 +1,7 @@
+## Changes in V1.0.0 Beta 003
+
+* Made scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [[#2982|https://github.com/ValveSoftware/halflife/issues/2982]]) (Thanks NongBenz)
+
 ## Changes in V1.0.0 Beta 002
 
 * Re-implemented view roll (halflife issue [[#1544|https://github.com/ValveSoftware/halflife/issues/1544]])
