@@ -3,7 +3,7 @@
 * Made scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [[#2982|https://github.com/ValveSoftware/halflife/issues/2982]]) (Thanks NongBenz)
 * Fixed Human Grunt shotgun damage not using correct skill values (halflife issue [[#3046|https://github.com/ValveSoftware/halflife/issues/3046]])
 * Ensured flashlight sprites have enough space between them and death notice text (halflife issue [[#1047|https://github.com/ValveSoftware/halflife/issues/1047]])
-* Removed all uses of pev->fov to simplify changing fov (halflife issue [[#3044|https://github.com/ValveSoftware/halflife/issues/3044]])
+* Removed all uses of pev->fov to simplify changing fov, and always let the server set the fov to ensure it restores correctly (halflife issue [[#3044|https://github.com/ValveSoftware/halflife/issues/3044]])
 * Removed m_fInZoom from Python & Crossbow to ensure zoom state restores correctly (halflife issue [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
 
 ## Changes in V1.0.0 Beta 002
