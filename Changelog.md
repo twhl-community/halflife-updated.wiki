@@ -5,6 +5,7 @@
 * Ensured flashlight sprites have enough space between them and death notice text (halflife issue [[#1047|https://github.com/ValveSoftware/halflife/issues/1047]])
 * Removed all uses of pev->fov to simplify changing fov, and always let the server set the fov to ensure it restores correctly (halflife issue [[#3044|https://github.com/ValveSoftware/halflife/issues/3044]])
 * Removed m_fInZoom from Python & Crossbow to ensure zoom state restores correctly (halflife issue [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
+* Made cheat protected commands `give`, `fov` and `impulse` check the value of `sv_cheats` on demand instead of caching the value, enabling the use of these cheats without having to restart the map (halflife issue [[#2511|https://github.com/ValveSoftware/halflife/issues/2511]])
 
 ## Changes in V1.0.0 Beta 002
 
