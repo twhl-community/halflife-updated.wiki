@@ -7,6 +7,7 @@
 * Removed m_fInZoom from Python & Crossbow to ensure zoom state restores correctly (halflife issue [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
 * Made cheat protected commands `give`, `fov` and `impulse` check the value of `sv_cheats` on demand instead of caching the value, enabling the use of these cheats without having to restart the map (halflife issue [[#2511|https://github.com/ValveSoftware/halflife/issues/2511]])
 * Refactored user messages globals to remove duplicate forward declarations
+* Added new engine functions added in the latest engine updates
 
 ## Changes in V1.0.0 Beta 002
 
