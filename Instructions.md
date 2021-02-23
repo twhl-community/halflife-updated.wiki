@@ -8,10 +8,10 @@ Half-Life Updated is currently available only on Windows. The system requirement
 
 2. Download the latest version from the [[Releases|https://github.com/Solokiller/halflife-updated/releases]] page.
 
-3. Extract the archive to your Half-Life directory. It should place a directory called `updated` in the `Half-Life` directory.
+3. Extract the archive to your Half-Life directory. It should place a directory called `halflife-updated` in the `Half-Life` directory.
 
 4. Restart Steam so the game is added to the list of games.
 
 ## Running the game
 
-You can run the game by either running it through Steam or by launching Half-Life with the command-line parameter `-game updated`.
+You can run the game by either running it through Steam or by launching Half-Life with the command-line parameter `-game halflife-updated`.
