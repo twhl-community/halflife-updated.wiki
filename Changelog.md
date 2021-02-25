@@ -1,3 +1,7 @@
+## Changes in V1.0.0 Beta 004
+
+* Added the option to change the default field of view to the Multiplayer Advanced dialog
+
 ## Changes in V1.0.0 Beta 003
 
 * Made scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [[#2982|https://github.com/ValveSoftware/halflife/issues/2982]]) (Thanks NongBenz)
