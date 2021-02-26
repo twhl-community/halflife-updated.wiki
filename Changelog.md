@@ -5,6 +5,7 @@
 * Use correct number of bits for iuser2 to ensure spectating player with index 32 works correctly (halflife issue [[#826|https://github.com/ValveSoftware/halflife/issues/826]])
 * Fixed sprite attachment bug causing sprites to appear in seemingly random locations (halflife issue [[#3058|https://github.com/ValveSoftware/halflife/issues/3058]])
 * Fixed monsters being resurrected if triggered while dying (halflife issue [[#3061|https://github.com/ValveSoftware/halflife/issues/3061]])
+* Changed game directory name to `halflife_updated`
 
 ## Changes in V1.0.0 Beta 003
 
