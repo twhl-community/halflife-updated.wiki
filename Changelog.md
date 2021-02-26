@@ -1,6 +1,7 @@
 ## Changes in V1.0.0 Beta 004
 
 * Added the option to change the default field of view to the Multiplayer Advanced dialog
+* Updated delta.lst to use latest one from vanilla Half-Life (includes spectator variables) (halflife issue [[#3062|https://github.com/ValveSoftware/halflife/issues/3062]])
 
 ## Changes in V1.0.0 Beta 003
 
