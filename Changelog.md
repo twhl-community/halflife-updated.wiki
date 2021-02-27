@@ -9,6 +9,7 @@
 * Fixed Tripmine & Python having wrong bodies sometimes when weapon prediction is enabled
 * Reset flashlight HUD status on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
 * Fixed ammo HUD drawing last weapon ammo if player has all weapons stripped (halflife issue [[#3063|https://github.com/ValveSoftware/halflife/issues/3063]])
+* Fixed train HUD not restoring (halflife issue [[#3064|https://github.com/ValveSoftware/halflife/issues/3064]])
 * Changed game directory name to `halflife_updated`
 
 ## Changes in V1.0.0 Beta 003
