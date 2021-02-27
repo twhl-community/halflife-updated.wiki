@@ -8,6 +8,7 @@
 * Make default_fov cvar archived (halflife issue [[#2237|https://github.com/ValveSoftware/halflife/issues/2237]])
 * Fixed Tripmine & Python having wrong bodies sometimes when weapon prediction is enabled
 * Reset flashlight HUD status on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
+* Fix ammo HUD drawing last weapon ammo if player has all weapons stripped (halflife issue [[#3063|https://github.com/ValveSoftware/halflife/issues/3063]])
 * Changed game directory name to `halflife_updated`
 
 ## Changes in V1.0.0 Beta 003
