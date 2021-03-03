@@ -1,6 +1,7 @@
 ## Changes in V1.0.0 Beta 005
 
 * Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
+* Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
 
 ## Changes in V1.0.0 Beta 004
 
