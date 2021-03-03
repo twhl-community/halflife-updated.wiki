@@ -1,3 +1,7 @@
+## Changes in V1.0.0 Beta 005
+
+* Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
+
 ## Changes in V1.0.0 Beta 004
 
 * Added the option to change the default field of view to the Multiplayer Advanced dialog
