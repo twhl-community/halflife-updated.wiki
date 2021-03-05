@@ -5,6 +5,10 @@
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
 * Ensure entity destructors are called
 
+### Code cleanup
+
+* Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
+
 ## Changes in V1.0.0 Beta 004
 
 * Added the option to change the default field of view to the Multiplayer Advanced dialog
