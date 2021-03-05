@@ -9,6 +9,7 @@
 
 * Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
 * Use override specifier where needed (clang-tidy modernize-use-override)
+* explicitly cast result of `offsetof` to int to silence warnings
 
 ## Changes in V1.0.0 Beta 004
 
