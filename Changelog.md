@@ -3,13 +3,14 @@
 * Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
 * Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
-* Ensure entity destructors are called
 
 ### Code cleanup
 
+* Ensure entity destructors are called
 * Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
 * Use override specifier where needed (clang-tidy modernize-use-override)
 * explicitly cast result of `offsetof` to int to silence warnings
+* Remove unnecessary returns and semicolons
 
 ## Changes in V1.0.0 Beta 004
 
