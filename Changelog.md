@@ -3,6 +3,7 @@
 * Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
 * Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
+* Removed DMC and Ricochet projects and source code (not supported by this repository)
 
 ### Code cleanup
 
