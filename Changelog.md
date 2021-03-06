@@ -3,7 +3,7 @@
 * Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
 * Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
-* Removed DMC and Ricochet projects and source code (not supported by this repository)
+* Removed DMC and Ricochet projects and source code (not supported by this repository). The last commit prior to this can be used to get the updated projects if you still need them: https://github.com/Solokiller/halflife-updated/tree/5aef8c54fc1c4862d53e393faac034295388792d
 
 ### Code cleanup
 
