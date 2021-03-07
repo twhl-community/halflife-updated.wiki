@@ -4,6 +4,7 @@
 * Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
 * Moved DMC & Ricochet projects to their own solution files. These projects were updated to work with VS2017 and VS2019 but will not receive any further changes.
+* Use RGB_YELLOWISH for health vertical bar & TFC concussion effect (was previously hardcoded to the same color)
 
 ### Code cleanup
 
