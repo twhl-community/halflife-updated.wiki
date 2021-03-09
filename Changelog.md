@@ -5,6 +5,10 @@
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
 * Moved DMC & Ricochet projects to their own solution files. These projects were updated to work with VS2017 and VS2019 but will not receive any further changes.
 * Use RGB_YELLOWISH for health vertical bar & TFC concussion effect (was previously hardcoded to the same color)
+* Fixed incorrect idle time values for RPG fidget, satchel & snark grenade deploy animations (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
+* Fixed hand grenade not playing deploy animation after finishing a throw (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
+* Switch to no weapon if retired weapon could not be switched from (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
+* Ensured PrimaryAmmoIndex & SecondaryAmmoIndex return valid values (halflife issue [[#3073|https://github.com/ValveSoftware/halflife/issues/3073]])
 
 ### Code cleanup
 
