@@ -9,14 +9,17 @@
 * Fixed hand grenade not playing deploy animation after finishing a throw (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
 * Switch to no weapon if retired weapon could not be switched from (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
 * Ensured PrimaryAmmoIndex & SecondaryAmmoIndex return valid values (halflife issue [[#3073|https://github.com/ValveSoftware/halflife/issues/3073]])
+* Increased size of Health message to 2 to allow sending of signed short values (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
+* Increased number of digits allowed in health value to 5 (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
 
 ### Code cleanup
 
-* Ensure entity destructors are called
-* Remove void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
-* Use override specifier where needed (clang-tidy modernize-use-override)
-* explicitly cast result of `offsetof` to int to silence warnings
-* Remove unnecessary returns and semicolons
+* Ensured entity destructors are called
+* Removed void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
+* Used override specifier where needed (clang-tidy modernize-use-override)
+* Explicitly cast result of `offsetof` to int to silence warnings
+* Removed unnecessary returns and semicolons
+* Defined NOMINMAX to disable min & max macros defined in Windows header
 
 ## Changes in V1.0.0 Beta 004
 
