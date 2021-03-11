@@ -16,6 +16,8 @@
 * Fixed trigger_camera movement and rotation speed being framerate-dependent (halflife issue [[#2924|https://github.com/ValveSoftware/halflife/issues/2924]])
 * Fixed flashlight icon not restoring properly on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
 * Set current time to time specified in save game data when saving & restoring entities (halflife issue [[#3065|https://github.com/ValveSoftware/halflife/issues/3065]])
+* Initialize ItemInfoArray & AmmoInfoArray on the client (halflife issue [[#3071|https://github.com/ValveSoftware/halflife/issues/3071]])
+* Use cached item info for client predicted reloads
 
 ### Code cleanup
 
