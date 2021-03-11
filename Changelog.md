@@ -14,7 +14,7 @@
 * Increased number of digits allowed in health value to 5 (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
 * Fixed Gargantua stomp attack being framerate-dependent (halflife issue [[#2876|https://github.com/ValveSoftware/halflife/issues/2876]])
 * Fixed trigger_camera movement and rotation speed being framerate-dependent (halflife issue [[#2924|https://github.com/ValveSoftware/halflife/issues/2924]])
-* Ensured client knows flashlight battery state on restore (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
+* Fixed flashlight icon not restoring properly on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
 
 ### Code cleanup
 
