@@ -4,6 +4,7 @@
 * Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
 * Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
 * Moved DMC & Ricochet projects to their own solution files. These projects were updated to work with VS2017 and VS2019 but will not receive any further changes.
+* Made Half-Life client dll depend on server dll to ensure server is built when launching a client debug session
 * Use RGB_YELLOWISH for health vertical bar & TFC concussion effect (was previously hardcoded to the same color)
 * Fixed incorrect idle time values for RPG fidget, satchel & snark grenade deploy animations (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
 * Fixed hand grenade not playing deploy animation after finishing a throw (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
@@ -11,6 +12,7 @@
 * Ensured PrimaryAmmoIndex & SecondaryAmmoIndex return valid values (halflife issue [[#3073|https://github.com/ValveSoftware/halflife/issues/3073]])
 * Increased size of Health message to 2 to allow sending of signed short values (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
 * Increased number of digits allowed in health value to 5 (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
+* Fixed Gargantua stomp attack being framerate-dependent (halflife issue [[#2876|https://github.com/ValveSoftware/halflife/issues/2876]])
 
 ### Code cleanup
 
