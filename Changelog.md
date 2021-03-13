@@ -19,6 +19,7 @@
 * Initialize ItemInfoArray & AmmoInfoArray on the client (halflife issue [[#3071|https://github.com/ValveSoftware/halflife/issues/3071]])
 * Use cached item info for client predicted reloads
 * Fixed gauss gun beams going in the wrong direction when player is viewing themselves through a camera (halflife issue [[#1744|https://github.com/ValveSoftware/halflife/issues/1744]])
+* Fix local player model using wrong pitch angles when seen through another entity (halflife issue [[#3075|https://github.com/ValveSoftware/halflife/issues/3075]])
 
 ### Code cleanup
 
