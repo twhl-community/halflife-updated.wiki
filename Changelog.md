@@ -23,6 +23,7 @@
 * Fixed buttons not sparking in multiplayer (halflife issue [[#1681|https://github.com/ValveSoftware/halflife/issues/1681]])
 * Fixed incorrect check for monster gag spawnflag (halflife issue [[#3076|https://github.com/ValveSoftware/halflife/issues/3076]])
 * Fixed func_plat trigger accessing freed memory if platform is removed (halflife issue [[#1725|https://github.com/ValveSoftware/halflife/issues/1725]])
+* Fixed multisource having off-by-one error in trigger handling (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]])
 
 ### Code cleanup
 
