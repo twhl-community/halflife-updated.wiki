@@ -63,6 +63,7 @@
 * Moved duplicated weapons code into weapons_shared.cpp
 * Moved clamp macro to Platform.h
 * Moved FNullEnt(CBaseEntity*) to cbase.h
+* Removed duplicate function declarations in player.cpp
 
 ## Changes in V1.0.0 Beta 004
 
