@@ -31,6 +31,8 @@
 * Explicitly cast result of `offsetof` to int to silence warnings
 * Removed unnecessary returns and semicolons
 * Defined NOMINMAX to disable min & max macros defined in Windows header
+* Moved FindEntityForward to util.h/.cpp & rename to UTIL_FindEntityForward
+* Refactored ClientCommand to acquire the player pointer only once
 
 ## Changes in V1.0.0 Beta 004
 
