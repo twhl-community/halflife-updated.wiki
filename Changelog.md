@@ -24,6 +24,7 @@
 * Fixed incorrect check for monster gag spawnflag (halflife issue [[#3076|https://github.com/ValveSoftware/halflife/issues/3076]])
 * Fixed func_plat trigger accessing freed memory if platform is removed (halflife issue [[#1725|https://github.com/ValveSoftware/halflife/issues/1725]])
 * Fixed multisource having off-by-one error in trigger handling (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]])
+* Fixed GetHullBounds & HUD_GetHullBounds using wrong syntax to copy vectors (halflife issue [[#1703|https://github.com/ValveSoftware/halflife/issues/1703]])
 
 ### Code cleanup
 
@@ -44,6 +45,20 @@
 * Clean up animation.cpp header includes
 * Moved primitive types aliases to Platform.h when possible
 * Properly defined model_s & model_t in pm_defs.h to silence Intellisense errors
+* Added #pragma once to mathlib header
+* Made Vector constructors constexpr
+* Refactored g_vecZero & vec3_origin into constexpr constants
+* Made R_TempSprite dir parameter const
+* Made hull vectors constexpr constants
+* Removed duplicate player view constants
+* Defined constant for dead player view
+* Cleaned up magic numbers to use constants
+* Removed duplicate weapon animation enums
+* Consolidated damage constants
+* Removed duplicate Egon constants, move constants to weapons.h
+* Removed duplicate vector cone constants
+* Removed duplicate SND_CHANGE_PITCH constant
+* Moved ARRAYSIZE definition to Platform.h
 
 ## Changes in V1.0.0 Beta 004
 
