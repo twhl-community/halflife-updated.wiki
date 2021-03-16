@@ -35,6 +35,15 @@
 * Defined NOMINMAX to disable min & max macros defined in Windows header
 * Moved FindEntityForward to util.h/.cpp & rename to UTIL_FindEntityForward
 * Refactored ClientCommand to acquire the player pointer only once
+* Refactored Vector code to remove use of vec3_t
+* Removed duplicate Vector definitions in util_vector.h
+* Removed shared_vec3_origin
+* Removed unused vector functions
+* Consolidated math header includes
+* Removed duplicate PI constant definitions
+* Clean up animation.cpp header includes
+* Moved primitive types aliases to Platform.h when possible
+* Properly defined model_s & model_t in pm_defs.h to silence Intellisense errors
 
 ## Changes in V1.0.0 Beta 004
 
