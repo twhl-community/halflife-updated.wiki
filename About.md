@@ -12,7 +12,7 @@ Only the latest Steam version of Half-Life is supported. For the Opposing Force 
 
 ## What isn't supported
 
-Backwards compatibility with WON and older versions of Steam Half-Life is not supported. You cannot use Updated clients to play on vanilla servers, you also cannot use vanilla clients to play on Updated servers.
+Backwards compatibility with WON and older versions of Steam Half-Life is not supported. Xash isn't supported, but may work. You cannot use Updated clients to play on vanilla servers, you also cannot use vanilla clients to play on Updated servers.
 
 Placing Updated game dlls in vanilla installations is not supported.
 
