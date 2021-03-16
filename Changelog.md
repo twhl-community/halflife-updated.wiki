@@ -59,6 +59,7 @@
 * Removed duplicate vector cone constants
 * Removed duplicate SND_CHANGE_PITCH constant
 * Moved ARRAYSIZE definition to Platform.h
+* Moved duplicated weapons code into weapons_shared.cpp
 
 ## Changes in V1.0.0 Beta 004
 
