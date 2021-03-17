@@ -26,6 +26,7 @@
 * Fixed multisource having off-by-one error in trigger handling (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]])
 * Fixed GetHullBounds & HUD_GetHullBounds using wrong syntax to copy vectors (halflife issue [[#1703|https://github.com/ValveSoftware/halflife/issues/1703]])
 * Fix CreateBaseline using player bounds parameters incorrectly (halflife issue [[#3078|https://github.com/ValveSoftware/halflife/issues/3078]])
+* Fix camera.h include guard (halflife issue [[#3035|https://github.com/ValveSoftware/halflife/pull/3035]])
 
 ### Code cleanup
 
