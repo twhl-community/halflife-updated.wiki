@@ -69,6 +69,7 @@
 * Removed hud_iface.h (redundant)
 * Removed duplicate FTENT_FADEOUT constant
 * Removed VGUI1 server browser code (obsolete)
+* Removed unused soundsystem, console panel, control config panel files
 
 ## Changes in V1.0.0 Beta 004
 
