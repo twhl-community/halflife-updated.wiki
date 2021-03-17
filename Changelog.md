@@ -70,6 +70,7 @@
 * Removed duplicate FTENT_FADEOUT constant
 * Removed VGUI1 server browser code (obsolete)
 * Removed unused soundsystem, console panel, control config panel files
+* Removed old project files & module definition files
 
 ## Changes in V1.0.0 Beta 004
 
