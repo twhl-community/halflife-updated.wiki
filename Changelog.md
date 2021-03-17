@@ -71,6 +71,7 @@
 * Removed VGUI1 server browser code (obsolete)
 * Removed unused soundsystem, console panel, control config panel files
 * Removed old project files & module definition files
+* Removed duplicate event function declarations, use event_args_t to ensure Intellisense can link declarations and definitions
 
 ## Changes in V1.0.0 Beta 004
 
