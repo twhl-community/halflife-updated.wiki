@@ -67,6 +67,7 @@
 * Removed duplicate function declarations in player.cpp
 * Added common & engine headers to projects
 * Removed hud_iface.h (redundant)
+* Removed duplicate FTENT_FADEOUT constant
 
 ## Changes in V1.0.0 Beta 004
 
