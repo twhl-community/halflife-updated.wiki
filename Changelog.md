@@ -68,6 +68,7 @@
 * Added common & engine headers to projects
 * Removed hud_iface.h (redundant)
 * Removed duplicate FTENT_FADEOUT constant
+* Removed VGUI1 server browser code (obsolete)
 
 ## Changes in V1.0.0 Beta 004
 
