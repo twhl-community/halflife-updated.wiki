@@ -32,7 +32,7 @@
 
 * Ensured entity destructors are called
 * Removed void from functions taking no arguments (clang-tidy modernize-redundant-void-arg)
-* Used override specifier where needed (clang-tidy modernize-use-override)
+* Used override specifier where needed (clang-tidy modernize-use-override) (Thanks LogicAndTrick for catching some missing ones)
 * Explicitly cast result of `offsetof` to int to silence warnings
 * Removed unnecessary returns and semicolons
 * Defined NOMINMAX to disable min & max macros defined in Windows header
