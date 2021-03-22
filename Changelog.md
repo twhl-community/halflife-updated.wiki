@@ -27,6 +27,7 @@
 * Fixed GetHullBounds & HUD_GetHullBounds using wrong syntax to copy vectors (halflife issue [[#1703|https://github.com/ValveSoftware/halflife/issues/1703]])
 * Fixed CreateBaseline using player bounds parameters incorrectly (halflife issue [[#3078|https://github.com/ValveSoftware/halflife/issues/3078]])
 * Fixed camera.h include guard (halflife issue [[#3035|https://github.com/ValveSoftware/halflife/pull/3035]])
+* Added new variables to player_info_t struct (Thanks ArroganceJustified)
 
 ### Code cleanup
 
