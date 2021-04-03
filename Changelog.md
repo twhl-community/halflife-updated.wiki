@@ -31,6 +31,7 @@
 * Linux compilation fixes (Thanks Shepard and LogicAndTrick)
 * Made IsFacing non-static so it can be used in other source files
 * Fixed HD Revolver model not playing the reload sound (halflife issue [[2351|https://github.com/ValveSoftware/halflife/issues/2351]])
+* Added `delta.lst` and the `resource` directory to the game installation
 
 ### Code cleanup
 
