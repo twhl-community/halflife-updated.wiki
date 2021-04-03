@@ -30,6 +30,7 @@
 * Added new variables to player_info_t struct (Thanks ArroganceJustified)
 * Linux compilation fixes (Thanks Shepard and LogicAndTrick)
 * Made IsFacing non-static so it can be used in other source files
+* Fixed HD Revolver model not playing the reload sound (halflife issue [[2351|https://github.com/ValveSoftware/halflife/issues/2351]])
 
 ### Code cleanup
 
