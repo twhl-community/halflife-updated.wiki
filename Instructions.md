@@ -10,7 +10,9 @@ Half-Life Updated is currently available only on Windows. The system requirement
 
 3. Extract the archive to your Half-Life directory. It should place a directory called `halflife_updated` in the `Half-Life` directory.
 
-4. Restart Steam so the game is added to the list of games.
+4. Run the script `halflife_updated/scripts/InstallHL.bat`
+
+5. Restart Steam so the game is added to the list of games.
 
 ## Running the game
 
