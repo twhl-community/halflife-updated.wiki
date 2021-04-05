@@ -1,3 +1,7 @@
+## Changes in V1.0.0 Beta 006
+
+* Reverted "Fixed multisource having off-by-one error in trigger handling" (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]]) to avoid edge cases were entities triggering the multisource use a delayed trigger which is not supported by fixed code
+
 ## Changes in V1.0.0 Beta 005
 
 * Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
