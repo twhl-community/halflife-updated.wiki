@@ -4,6 +4,7 @@
 * Fixed func_breakable keyvalue "explosion" not working (#24) (Thanks ArroganceJustified)
 * Fixed saytext message handling potentially causing buffer overflow (halflife issue [[#3095|https://github.com/ValveSoftware/halflife/issues/3095]])
 * Implemented skill cvars sk_plr_hornet_dmg1/2/3 for player Hornet gun damage
+* Fixed memory leak in VGUI1 image loading code (halflife issue [[#3101|https://github.com/ValveSoftware/halflife/issues/3101]])
 
 ## Changes in V1.0.0 Beta 005
 
