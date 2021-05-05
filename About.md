@@ -21,3 +21,13 @@ These repositories have a limited scope and will not have major changes applied.
 ## Future
 
 Once complete the Updated repositories will be merged into a single new project that aims to provide major changes. This project will be unveiled at some point in the future.
+
+## Deathmatch Classic and Ricochet
+
+The source code for Deathmatch Classic and Ricochet is in the original Half-Life SDK. The purpose of these updated repositories is to provide updated versions only for Half-Life and its expansion packs, so the source code for these mods has been removed.
+
+Since the vanilla versions don't compile under newer versions of Visual Studio separate repositories have been made that provide the same updates to make them compile:
+* https://github.com/Solokiller/dmc-updated
+* https://github.com/Solokiller/ricochet-updated
+
+Unlike the other updated repositories these only provide basic fixes. No further development and support will be provided.
