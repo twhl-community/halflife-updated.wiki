@@ -5,6 +5,7 @@
 * Fixed saytext message handling potentially causing buffer overflow (halflife issue [[#3095|https://github.com/ValveSoftware/halflife/issues/3095]])
 * Implemented skill cvars sk_plr_hornet_dmg1/2/3 for player Hornet gun damage
 * Fixed memory leak in VGUI1 image loading code (halflife issue [[#3101|https://github.com/ValveSoftware/halflife/issues/3101]])
+* Moved DMC & Ricochet source code and projects to their own repositories. See About page for more information: https://github.com/Solokiller/halflife-updated/wiki/About
 
 ## Changes in V1.0.0 Beta 005
 
