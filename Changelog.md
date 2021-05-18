@@ -7,6 +7,7 @@
 * Fixed memory leak in VGUI1 image loading code (halflife issue [[#3101|https://github.com/ValveSoftware/halflife/issues/3101]])
 * Moved DMC & Ricochet source code and projects to their own repositories. See About page for more information: https://github.com/Solokiller/halflife-updated/wiki/About
 * Deleted dmc & Ricochet fgds
+* Added ehandle.cpp to Linux Makefiles
 
 ## Changes in V1.0.0 Beta 005
 
