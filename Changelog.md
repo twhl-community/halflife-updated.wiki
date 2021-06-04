@@ -8,6 +8,7 @@
 * Moved DMC & Ricochet source code and projects to their own repositories. See About page for more information: https://github.com/Solokiller/halflife-updated/wiki/About
 * Deleted dmc & Ricochet fgds
 * Added ehandle.cpp to Linux Makefiles
+* Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [[#3110|https://github.com/ValveSoftware/halflife/issues/3110]])
 
 ## Changes in V1.0.0 Beta 005
 
