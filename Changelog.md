@@ -1,10 +1,6 @@
-## Changes in V1.0.0 Beta 007
+## Changes in V1.0.0 Beta 006
 
 Note: this update has not been released yet.
-
-* Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/Solokiller/halflife-updated/pull/32)
-
-## Changes in V1.0.0 Beta 006
 
 * Reverted "Fixed multisource having off-by-one error in trigger handling" (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]]) to avoid edge cases were entities triggering the multisource use a delayed trigger which is not supported by fixed code
 * Fixed func_breakable keyvalue "explosion" not working (#24) (Thanks ArroganceJustified)
@@ -15,6 +11,7 @@ Note: this update has not been released yet.
 * Deleted dmc & Ricochet fgds
 * Added ehandle.cpp to Linux Makefiles
 * Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [[#3110|https://github.com/ValveSoftware/halflife/issues/3110]])
+* Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/Solokiller/halflife-updated/pull/32)
 
 ## Changes in V1.0.0 Beta 005
 
