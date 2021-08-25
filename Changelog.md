@@ -12,6 +12,7 @@ Note: this update has not been released yet.
 * Added ehandle.cpp to Linux Makefiles
 * Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [[#3110|https://github.com/ValveSoftware/halflife/issues/3110]])
 * Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/Solokiller/halflife-updated/pull/32)
+* Removed DMC & Ricochet Makefiles
 
 ## Changes in V1.0.0 Beta 005
 
