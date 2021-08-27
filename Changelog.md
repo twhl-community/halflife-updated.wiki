@@ -13,6 +13,7 @@ Note: this update has not been released yet.
 * Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [[#3110|https://github.com/ValveSoftware/halflife/issues/3110]])
 * Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/Solokiller/halflife-updated/pull/32)
 * Removed DMC & Ricochet Makefiles
+*  Update Linux makefiles to use g++ instead of gcc to compile and link all code (Thanks MegaBrutal for bringing this to my attention) [#33](https://github.com/Solokiller/halflife-updated/issues/33)
 
 ## Changes in V1.0.0 Beta 005
 
