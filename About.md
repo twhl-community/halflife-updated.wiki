@@ -18,6 +18,10 @@ Placing Updated game dlls in vanilla installations is not supported.
 
 These repositories have a limited scope and will not have major changes applied.
 
+## CMake version
+
+A CMake version of this repository is available [[here|https://github.com/SamVanheer/halflife-updated-cmake]]. It allows you to create project files on Windows and Linux using CMake, and automatically sets up debugging settings on Windows to allow you to create mods that can be installed to a mod directory and launched from Visual Studio in a matter of minutes.
+
 ## Future
 
 Once complete the Updated repositories will be merged into a single new project that aims to provide major changes. This project will be unveiled at some point in the future.
