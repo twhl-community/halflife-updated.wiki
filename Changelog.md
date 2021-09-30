@@ -2,7 +2,7 @@
 
 Note: this update has not been released yet.
 
-* Reverted "Fixed multisource having off-by-one error in trigger handling" (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]]) to avoid edge cases were entities triggering the multisource use a delayed trigger which is not supported by fixed code
+* Reverted "Fixed multisource having off-by-one error in trigger handling" (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]]) to avoid edge cases where entities triggering the multisource use a delayed trigger which is not supported by fixed code
 * Fixed func_breakable keyvalue "explosion" not working (#24) (Thanks ArroganceJustified)
 * Fixed saytext message handling potentially causing buffer overflow (halflife issue [[#3095|https://github.com/ValveSoftware/halflife/issues/3095]])
 * Implemented skill cvars sk_plr_hornet_dmg1/2/3 for player Hornet gun damage
