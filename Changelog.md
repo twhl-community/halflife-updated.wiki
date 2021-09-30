@@ -8,9 +8,9 @@ Note: this update has not been released yet.
 * Implemented skill cvars sk_plr_hornet_dmg1/2/3 for player Hornet gun damage
 * Fixed memory leak in VGUI1 image loading code (halflife issue [[#3101|https://github.com/ValveSoftware/halflife/issues/3101]])
 * Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [[#3110|https://github.com/ValveSoftware/halflife/issues/3110]])
-* Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/Solokiller/halflife-updated/pull/32)
-*  Update Linux makefiles to use g++ instead of gcc to compile and link all code (Thanks MegaBrutal for bringing this to my attention) [#33](https://github.com/Solokiller/halflife-updated/issues/33)
-* Moved DMC & Ricochet source code and projects to their own repositories. See About page for more information: https://github.com/Solokiller/halflife-updated/wiki/About
+* Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/SamVanheer/halflife-updated/pull/32)
+*  Update Linux makefiles to use g++ instead of gcc to compile and link all code (Thanks MegaBrutal for bringing this to my attention) [#33](https://github.com/SamVanheer/halflife-updated/issues/33)
+* Moved DMC & Ricochet source code and projects to their own repositories. See About page for more information: https://github.com/SamVanheer/halflife-updated/wiki/About
 * Deleted DMC & Ricochet fgds
 * Removed DMC & Ricochet Makefiles
 
