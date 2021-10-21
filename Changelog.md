@@ -5,6 +5,7 @@ Note: this beta has not been released yet.
 * Fixed cycler_sprite not saving [#43](https://github.com/SamVanheer/halflife-updated/issues/43)
 * Fixed rpg reload reading uninitialized variable [#42](https://github.com/SamVanheer/halflife-updated/issues/42)
 * Made event playback functions const correct [#41](https://github.com/SamVanheer/halflife-updated/issues/41)
+* Removed unused skiplocal parameter [#38](https://github.com/SamVanheer/halflife-updated/issues/38)
 
 ## Changes in V1.0.0 Beta 006
 
