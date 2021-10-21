@@ -1,3 +1,9 @@
+## Changes in V1.0.0 Beta 007
+
+Note: this beta has not been released yet.
+
+* Fixed cycler_sprite not saving [#43](https://github.com/SamVanheer/halflife-updated/issues/43)
+
 ## Changes in V1.0.0 Beta 006
 
 * Reverted "Fixed multisource having off-by-one error in trigger handling" (halflife issue [[#1737|https://github.com/ValveSoftware/halflife/issues/1737]]) to avoid edge cases where entities triggering the multisource use a delayed trigger which is not supported by fixed code
