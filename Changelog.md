@@ -8,6 +8,7 @@ Note: this beta has not been released yet.
 * Removed unused skiplocal parameter [#38](https://github.com/SamVanheer/halflife-updated/issues/38)
 * Enabled multiprocessor compilation for Windows builds [#39](https://github.com/SamVanheer/halflife-updated/issues/39)
 * Changed default toolset to non-XP compatible one and set Windows SDK version to W10 [#44](https://github.com/SamVanheer/halflife-updated/issues/44)
+* Made CBaseEntity debug setters const correct
 
 ## Changes in V1.0.0 Beta 006
 
