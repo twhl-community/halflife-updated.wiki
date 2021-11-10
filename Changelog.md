@@ -10,6 +10,7 @@ Note: this beta has not been released yet.
 * Changed default toolset to non-XP compatible one and set Windows SDK version to W10 [#44](https://github.com/SamVanheer/halflife-updated/issues/44)
 * Made CBaseEntity debug setters const correct
 * Made HUD string drawing methods const correct
+* Improved const correctness in engine APIs
 
 ## Changes in V1.0.0 Beta 006
 
