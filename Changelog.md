@@ -11,6 +11,7 @@ Note: this beta has not been released yet.
 * Made CBaseEntity debug setters const correct
 * Made HUD string drawing methods const correct
 * Improved const correctness in engine APIs
+* Added new cvar flags added by recent engine updates [#46](https://github.com/SamVanheer/halflife-updated/issues/46)
 
 ## Changes in V1.0.0 Beta 006
 
