@@ -12,6 +12,7 @@ Note: this beta has not been released yet.
 * Made HUD string drawing methods const correct
 * Improved const correctness in engine APIs
 * Added new cvar flags added by recent engine updates [#46](https://github.com/SamVanheer/halflife-updated/issues/46)
+* Removed obsolete preprocessor macro checks [#47](https://github.com/SamVanheer/halflife-updated/issues/47)
 
 ## Changes in V1.0.0 Beta 006
 
