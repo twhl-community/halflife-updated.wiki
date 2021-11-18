@@ -15,6 +15,7 @@ Note: this beta has not been released yet.
 * Removed obsolete preprocessor macro checks [#47](https://github.com/SamVanheer/halflife-updated/issues/47)
 * Cleaned up uses of the node graph global [#48](https://github.com/SamVanheer/halflife-updated/issues/48)
 * Disabled as many Windows.h dependencies as possible [#49](https://github.com/SamVanheer/halflife-updated/issues/49)
+* Removed benchmarking functionality [#54](https://github.com/SamVanheer/halflife-updated/issues/54)
 
 ## Changes in V1.0.0 Beta 006
 
