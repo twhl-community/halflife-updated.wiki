@@ -27,6 +27,7 @@ Note: this beta has not been released yet.
 * Removed duplicate interface.h/.cpp files [#60](https://github.com/SamVanheer/halflife-updated/issues/60)
 * Added pragma once to all headers that need it [#51](https://github.com/SamVanheer/halflife-updated/issues/51)
 * Use snprintf everywhere instead of _snprintf [#61](https://github.com/SamVanheer/halflife-updated/issues/61)
+* Use WIN32 preprocessor macro instead of _WIN32 [#62](https://github.com/SamVanheer/halflife-updated/issues/62)
 
 ## Changes in V1.0.0 Beta 006
 
