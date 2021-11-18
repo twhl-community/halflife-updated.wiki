@@ -13,6 +13,7 @@ Note: this beta has not been released yet.
 * Improved const correctness in engine APIs
 * Added new cvar flags added by recent engine updates [#46](https://github.com/SamVanheer/halflife-updated/issues/46)
 * Removed obsolete preprocessor macro checks [#47](https://github.com/SamVanheer/halflife-updated/issues/47)
+* Cleaned up uses of the node graph global [#48](https://github.com/SamVanheer/halflife-updated/issues/48)
 
 ## Changes in V1.0.0 Beta 006
 
