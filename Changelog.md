@@ -16,6 +16,7 @@ Note: this beta has not been released yet.
 * Cleaned up uses of the node graph global [#48](https://github.com/SamVanheer/halflife-updated/issues/48)
 * Disabled as many Windows.h dependencies as possible [#49](https://github.com/SamVanheer/halflife-updated/issues/49)
 * Removed benchmarking functionality [#54](https://github.com/SamVanheer/halflife-updated/issues/54)
+* Removed game_controls.lib from the client project [#55](https://github.com/SamVanheer/halflife-updated/issues/55)
 
 ## Changes in V1.0.0 Beta 006
 
