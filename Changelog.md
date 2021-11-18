@@ -24,6 +24,7 @@ Note: this beta has not been released yet.
 * Merged platform abstraction headers [#53](https://github.com/SamVanheer/halflife-updated/issues/53)
 * Removed redundant include guards [#52](https://github.com/SamVanheer/halflife-updated/issues/52)
 * Converted all include guards to pragma once [#50](https://github.com/SamVanheer/halflife-updated/issues/50)
+* Removed duplicate interface.h/.cpp files [#60](https://github.com/SamVanheer/halflife-updated/issues/60)
 
 ## Changes in V1.0.0 Beta 006
 
