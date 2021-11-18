@@ -20,6 +20,7 @@ Note: this beta has not been released yet.
 * Defined platform-agnostic types for common structures [#56](https://github.com/SamVanheer/halflife-updated/issues/56)
 * Removed obsolete engine APIs related to security modules [#57](https://github.com/SamVanheer/halflife-updated/issues/57)
 * Removed extern C wrappers around functions [#58](https://github.com/SamVanheer/halflife-updated/issues/58)
+* Reworked some uses of platform-specific code to be cross-platform [#59](https://github.com/SamVanheer/halflife-updated/issues/59)
 
 ## Changes in V1.0.0 Beta 006
 
