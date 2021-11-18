@@ -23,6 +23,7 @@ Note: this beta has not been released yet.
 * Reworked some uses of platform-specific code to be cross-platform [#59](https://github.com/SamVanheer/halflife-updated/issues/59)
 * Merged platform abstraction headers [#53](https://github.com/SamVanheer/halflife-updated/issues/53)
 * Removed redundant include guards [#52](https://github.com/SamVanheer/halflife-updated/issues/52)
+* Converted all include guards to pragma once [#50](https://github.com/SamVanheer/halflife-updated/issues/50)
 
 ## Changes in V1.0.0 Beta 006
 
