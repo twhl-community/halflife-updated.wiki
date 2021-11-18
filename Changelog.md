@@ -25,6 +25,7 @@ Note: this beta has not been released yet.
 * Removed redundant include guards [#52](https://github.com/SamVanheer/halflife-updated/issues/52)
 * Converted all include guards to pragma once [#50](https://github.com/SamVanheer/halflife-updated/issues/50)
 * Removed duplicate interface.h/.cpp files [#60](https://github.com/SamVanheer/halflife-updated/issues/60)
+* Added pragma once to all headers that need it [#51](https://github.com/SamVanheer/halflife-updated/issues/51)
 
 ## Changes in V1.0.0 Beta 006
 
