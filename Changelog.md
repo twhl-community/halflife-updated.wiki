@@ -31,6 +31,7 @@ Note: this beta has not been released yet.
 * Removed unnecessary _cdecl in function declarations [#63](https://github.com/SamVanheer/halflife-updated/issues/63)
 * Removed useless try-catch statement in command menu parsing code [#64](https://github.com/SamVanheer/halflife-updated/issues/64)
 * Reworked some uses of platform-specific code to be cross-platform [#59](https://github.com/SamVanheer/halflife-updated/issues/59)
+* Save FIELD_BOOLEAN as byte array [#65](https://github.com/SamVanheer/halflife-updated/issues/65)
 
 ## Changes in V1.0.0 Beta 006
 
