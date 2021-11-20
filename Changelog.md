@@ -36,6 +36,7 @@ Note: this beta has not been released yet.
 * Fixed crossbow fire on empty sequence not playing [#68](https://github.com/SamVanheer/halflife-updated/pull/68) (Thanks malortie)
 * Fixed glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
 * Reworked operator new and delete overloads to allocate memory directly [#71](https://github.com/SamVanheer/halflife-updated/issues/71)
+* Fixed func_rotating not reporting keyvalue spawnorigin as handled [#72](https://github.com/SamVanheer/halflife-updated/issues/72)
 
 ## Changes in V1.0.0 Beta 006
 
