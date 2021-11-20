@@ -35,6 +35,7 @@ Note: this beta has not been released yet.
 * Fixed RPG client prediction results stored in wrong pointer [#67](https://github.com/SamVanheer/halflife-updated/pull/67) (Thanks malortie)
 * Fixed crossbow fire on empty sequence not playing [#68](https://github.com/SamVanheer/halflife-updated/pull/68) (Thanks malortie)
 * Fixed glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
+* Reworked operator new and delete overloads to allocate memory directly [#71](https://github.com/SamVanheer/halflife-updated/issues/71)
 
 ## Changes in V1.0.0 Beta 006
 
