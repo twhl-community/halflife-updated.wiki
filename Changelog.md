@@ -32,6 +32,9 @@ Note: this beta has not been released yet.
 * Removed useless try-catch statement in command menu parsing code [#64](https://github.com/SamVanheer/halflife-updated/issues/64)
 * Reworked some uses of platform-specific code to be cross-platform [#59](https://github.com/SamVanheer/halflife-updated/issues/59)
 * Save FIELD_BOOLEAN as byte array [#65](https://github.com/SamVanheer/halflife-updated/issues/65)
+* Fixed RPG client prediction results stored in wrong pointer [#67](https://github.com/SamVanheer/halflife-updated/pull/67) (Thanks malortie)
+* Fixed crossbow fire on empty sequence not playing [#68](https://github.com/SamVanheer/halflife-updated/pull/68) (Thanks malortie)
+* Fixed glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
 
 ## Changes in V1.0.0 Beta 006
 
