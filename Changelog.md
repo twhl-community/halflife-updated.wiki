@@ -38,6 +38,8 @@ Note: this beta has not been released yet.
 * Reworked operator new and delete overloads to allocate memory directly [#71](https://github.com/SamVanheer/halflife-updated/issues/71)
 * Fixed func_rotating not reporting keyvalue spawnorigin as handled [#72](https://github.com/SamVanheer/halflife-updated/issues/72)
 * Fixed infodecal not reporting keyvalue texture as handled [#73](https://github.com/SamVanheer/halflife-updated/issues/73)
+* Fixed beam attachment invalidated on restore [#74](https://github.com/SamVanheer/halflife-updated/pull/74) (Thanks malortie)
+* Removed identical line in conditional statement [#75](https://github.com/SamVanheer/halflife-updated/pull/75) (Thanks malortie)
 
 ## Changes in V1.0.0 Beta 006
 
