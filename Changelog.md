@@ -54,6 +54,7 @@ Note: this beta has not been released yet.
 * Formatted all files and added clang-format configuration file [#84](https://github.com/SamVanheer/halflife-updated/issues/84)
 * Set C++ standard to 17 [#85](https://github.com/SamVanheer/halflife-updated/issues/85)
 * Provided access to engine filesystem [#86](https://github.com/SamVanheer/halflife-updated/issues/86)
+* Use engine filesystem to load and save node graph files [#87](https://github.com/SamVanheer/halflife-updated/issues/87)
 
 ## Changes in V1.0.0 Beta 006
 
