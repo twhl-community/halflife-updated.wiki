@@ -55,6 +55,7 @@ Note: this beta has not been released yet.
 * Set C++ standard to 17 [#85](https://github.com/SamVanheer/halflife-updated/issues/85)
 * Provided access to engine filesystem [#86](https://github.com/SamVanheer/halflife-updated/issues/86)
 * Use engine filesystem to load and save node graph files [#87](https://github.com/SamVanheer/halflife-updated/issues/87)
+* Removed unused types [#88](https://github.com/SamVanheer/halflife-updated/issues/88)
 
 ## Changes in V1.0.0 Beta 006
 
