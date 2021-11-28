@@ -58,6 +58,8 @@ Note: this beta has not been released yet.
 * Removed unused types [#88](https://github.com/SamVanheer/halflife-updated/issues/88)
 * Removed unused globals and duplicate global variable forward declarations [#89](https://github.com/SamVanheer/halflife-updated/issues/89)
 * Removed obsolete interface APIs [#90](https://github.com/SamVanheer/halflife-updated/issues/90)
+* Overhauled vector types to use constexpr, simplify code [#92](https://github.com/SamVanheer/halflife-updated/issues/92)
+* Fixed or silence compiler warnings [#91](https://github.com/SamVanheer/halflife-updated/issues/91)
 
 ## Changes in V1.0.0 Beta 006
 
