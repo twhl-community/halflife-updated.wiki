@@ -53,6 +53,7 @@ Note: this beta has not been released yet.
 * Enabled certain Clang-tidy checks [#66](https://github.com/SamVanheer/halflife-updated/issues/66)
 * Formatted all files and added clang-format configuration file [#84](https://github.com/SamVanheer/halflife-updated/issues/84)
 * Set C++ standard to 17 [#85](https://github.com/SamVanheer/halflife-updated/issues/85)
+* Provided access to engine filesystem [#86](https://github.com/SamVanheer/halflife-updated/issues/86)
 
 ## Changes in V1.0.0 Beta 006
 
