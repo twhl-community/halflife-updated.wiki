@@ -47,6 +47,7 @@ Note: this beta has not been released yet.
     * MOTD.cpp [#81](https://github.com/SamVanheer/halflife-updated/pull/81)
     * scoreboard.cpp [#82](https://github.com/SamVanheer/halflife-updated/pull/82)
 * Removed DMC and Ricochet VS 2017 projects to match removal of VS 2019 projects [#79](https://github.com/SamVanheer/halflife-updated/pull/79) (Thanks malortie)
+* Fixed Snark movetype being changed unconditionally (halflife issue [#3175](https://github.com/ValveSoftware/halflife/issues/3175))
 
 ## Changes in V1.0.0 Beta 006
 
