@@ -40,6 +40,13 @@ Note: this beta has not been released yet.
 * Fixed infodecal not reporting keyvalue texture as handled [#73](https://github.com/SamVanheer/halflife-updated/issues/73)
 * Fixed beam attachment invalidated on restore [#74](https://github.com/SamVanheer/halflife-updated/pull/74) (Thanks malortie)
 * Removed identical line in conditional statement [#75](https://github.com/SamVanheer/halflife-updated/pull/75) (Thanks malortie)
+* Removed unused files (Thanks malortie):
+    * AI_BaseNPC_Schedule.cpp [#77](https://github.com/SamVanheer/halflife-updated/pull/77)
+    * glock.cpp [#78](https://github.com/SamVanheer/halflife-updated/pull/78)
+    * mpstubb.cpp [#80](https://github.com/SamVanheer/halflife-updated/pull/80)
+    * MOTD.cpp [#81](https://github.com/SamVanheer/halflife-updated/pull/81)
+    * scoreboard.cpp [#82](https://github.com/SamVanheer/halflife-updated/pull/82)
+* Removed DMC and Ricochet VS 2017 projects to match removal of VS 2019 projects [#79](https://github.com/SamVanheer/halflife-updated/pull/79) (Thanks malortie)
 
 ## Changes in V1.0.0 Beta 006
 
