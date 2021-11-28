@@ -51,6 +51,7 @@ Note: this beta has not been released yet.
 * Fixed invalid conversions between bool and other types [#69](https://github.com/SamVanheer/halflife-updated/issues/69)
 * Reworked all uses of int and int-like types to use bool when the value is boolean [#83](https://github.com/SamVanheer/halflife-updated/issues/83)
 * Enabled certain Clang-tidy checks [#66](https://github.com/SamVanheer/halflife-updated/issues/66)
+* Formatted all files and added clang-format configuration file [#84](https://github.com/SamVanheer/halflife-updated/issues/84)
 
 ## Changes in V1.0.0 Beta 006
 
