@@ -64,6 +64,7 @@ Note: this beta has not been released yet.
 * Reworked CSave & CRestore to eliminate null data pointers [#94](https://github.com/SamVanheer/halflife-updated/issues/94)
 * Fixed Human Grunt checking enemy incorrectly in CheckMeleeAttack1 (halflife issue [#3176](https://github.com/ValveSoftware/halflife/issues/3176))
 * Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
+* Reworked mouse thread code to use standard types [#95](https://github.com/SamVanheer/halflife-updated/issues/95)
 
 ## Changes in V1.0.0 Beta 006
 
