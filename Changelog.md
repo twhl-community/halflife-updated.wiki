@@ -61,6 +61,7 @@ Note: this beta has not been released yet.
 * Overhauled vector types to use constexpr, simplify code [#92](https://github.com/SamVanheer/halflife-updated/issues/92)
 * Fixed or silence compiler warnings [#91](https://github.com/SamVanheer/halflife-updated/issues/91)
 * Removed unused VGUI1 code in vgui_int.cpp [#93](https://github.com/SamVanheer/halflife-updated/issues/93)
+* Reworked CSave & CRestore to eliminate null data pointers [#94](https://github.com/SamVanheer/halflife-updated/issues/94)
 
 ## Changes in V1.0.0 Beta 006
 
