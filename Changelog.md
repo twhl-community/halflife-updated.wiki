@@ -66,6 +66,7 @@ Note: this beta has not been released yet.
 * Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
 * Reworked mouse thread code to use standard types [#95](https://github.com/SamVanheer/halflife-updated/issues/95)
 * Fixed speaker entity not handling invalid preset values correctly (halflife issue [#3178](https://github.com/ValveSoftware/halflife/issues/3178))
+* Replaced stackalloc-based saytext code with fixed-size buffer to avoid using alloca (halflife issue [#3179](https://github.com/ValveSoftware/halflife/issues/3179))
 
 ## Changes in V1.0.0 Beta 006
 
