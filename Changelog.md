@@ -67,6 +67,8 @@ Note: this beta has not been released yet.
 * Reworked mouse thread code to use standard types [#95](https://github.com/SamVanheer/halflife-updated/issues/95)
 * Fixed speaker entity not handling invalid preset values correctly (halflife issue [#3178](https://github.com/ValveSoftware/halflife/issues/3178))
 * Replaced stackalloc-based saytext code with fixed-size buffer to avoid using alloca (halflife issue [#3179](https://github.com/ValveSoftware/halflife/issues/3179))
+* Define and use constants for maximum number of players and weapons [#96](https://github.com/SamVanheer/halflife-updated/issues/96)
+* Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
 
 ## Changes in V1.0.0 Beta 006
 
