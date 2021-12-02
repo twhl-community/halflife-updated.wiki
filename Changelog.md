@@ -69,6 +69,7 @@ Note: this beta has not been released yet.
 * Replaced stackalloc-based saytext code with fixed-size buffer to avoid using alloca (halflife issue [#3179](https://github.com/ValveSoftware/halflife/issues/3179))
 * Define and use constants for maximum number of players and weapons [#96](https://github.com/SamVanheer/halflife-updated/issues/96)
 * Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
+* Added support for saving and restoring 64 bit integers [#99](https://github.com/SamVanheer/halflife-updated/issues/99)
 
 ## Changes in V1.0.0 Beta 006
 
