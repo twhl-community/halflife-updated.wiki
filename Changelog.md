@@ -70,6 +70,7 @@ Note: this beta has not been released yet.
 * Define and use constants for maximum number of players and weapons [#96](https://github.com/SamVanheer/halflife-updated/issues/96)
 * Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
 * Added support for saving and restoring 64 bit integers [#99](https://github.com/SamVanheer/halflife-updated/issues/99)
+* Fixed crowbar not showing in weapon list if there are empty weapon slots with a lower id (halflife [#3181](https://github.com/ValveSoftware/halflife/issues/3181))
 
 ## Changes in V1.0.0 Beta 006
 
