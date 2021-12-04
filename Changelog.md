@@ -78,6 +78,7 @@ Note: this beta has not been released yet.
     * Alien slave [#102](https://github.com/SamVanheer/halflife-updated/pull/102)
     * Leech [#103](https://github.com/SamVanheer/halflife-updated/pull/103)
     * Zombie [#104](https://github.com/SamVanheer/halflife-updated/pull/104)
+* Removed unused variables in the client side event playback code [#105](https://github.com/SamVanheer/halflife-updated/pull/105) (Thanks malortie)
 
 ## Changes in V1.0.0 Beta 006
 
