@@ -83,6 +83,13 @@ Note: this beta has not been released yet.
 * Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
 * Renamed hl_wpn_glock.cpp to glock.cpp [#108](https://github.com/SamVanheer/halflife-updated/pull/108) (Thanks malortie)
 * Fixed default implementation of HasTarget not checking the right variable [#109](https://github.com/SamVanheer/halflife-updated/pull/109) (Thanks malortie)
+* Removed preprocessor checks for other games (Thanks malortie):
+    * Team Fortress Classic [#110](https://github.com/SamVanheer/halflife-updated/pull/110)
+    * Condition Zero [#111](https://github.com/SamVanheer/halflife-updated/pull/111)
+    * Counter-Strike [#112](https://github.com/SamVanheer/halflife-updated/pull/112)
+    * Day Of Defeat [#113](https://github.com/SamVanheer/halflife-updated/pull/113)
+    * Blue Shift [#114](https://github.com/SamVanheer/halflife-updated/pull/114)
+    * Deathmatch Classic and Threewave [#115](https://github.com/SamVanheer/halflife-updated/pull/115)
 
 ## Changes in V1.0.0 Beta 006
 
