@@ -82,6 +82,7 @@ Note: this beta has not been released yet.
 * Fixed invalidated linked entities in node graph [#106](https://github.com/SamVanheer/halflife-updated/pull/106) (Thanks zaklaus)
 * Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
 * Renamed hl_wpn_glock.cpp to glock.cpp [#108](https://github.com/SamVanheer/halflife-updated/pull/108) (Thanks malortie)
+* Fixed default implementation of HasTarget not checking the right variable [#108](https://github.com/SamVanheer/halflife-updated/pull/109) (Thanks malortie)
 
 ## Changes in V1.0.0 Beta 006
 
