@@ -72,6 +72,12 @@ Note: this beta has not been released yet.
 * Added support for saving and restoring 64 bit integers [#99](https://github.com/SamVanheer/halflife-updated/issues/99)
 * Fixed crowbar not showing in weapon list if there are empty weapon slots with a lower id (halflife [#3181](https://github.com/ValveSoftware/halflife/issues/3181))
 * Added support for adding 64 weapons [#98](https://github.com/SamVanheer/halflife-updated/issues/98)
+* Use sound array macros (Thanks malortie):
+    * Alien grunt [#100](https://github.com/SamVanheer/halflife-updated/pull/100)
+    * Gargantua [#101](https://github.com/SamVanheer/halflife-updated/pull/101)
+    * Alien slave [#102](https://github.com/SamVanheer/halflife-updated/pull/102)
+    * Leech [#103](https://github.com/SamVanheer/halflife-updated/pull/103)
+    * Zombie [#104](https://github.com/SamVanheer/halflife-updated/pull/104)
 
 ## Changes in V1.0.0 Beta 006
 
