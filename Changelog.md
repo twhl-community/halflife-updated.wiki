@@ -80,6 +80,7 @@ Note: this beta has not been released yet.
     * Zombie [#104](https://github.com/SamVanheer/halflife-updated/pull/104)
 * Removed unused variables in the client side event playback code [#105](https://github.com/SamVanheer/halflife-updated/pull/105) (Thanks malortie)
 * Fixed invalidated linked entities in node graph [#106](https://github.com/SamVanheer/halflife-updated/pull/106) (Thanks zaklaus)
+* Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107)
 
 ## Changes in V1.0.0 Beta 006
 
