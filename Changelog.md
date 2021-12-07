@@ -90,6 +90,7 @@ Note: this beta has not been released yet.
     * Day Of Defeat [#113](https://github.com/SamVanheer/halflife-updated/pull/113)
     * Blue Shift [#114](https://github.com/SamVanheer/halflife-updated/pull/114)
     * Deathmatch Classic and Threewave [#115](https://github.com/SamVanheer/halflife-updated/pull/115)
+* Removed VS2017 projects [#118](https://github.com/SamVanheer/halflife-updated/issues/118)
 
 ## Changes in V1.0.0 Beta 006
 
