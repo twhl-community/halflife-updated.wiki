@@ -81,7 +81,7 @@ Note: this beta has not been released yet.
 * Removed unused variables in the client side event playback code [#105](https://github.com/SamVanheer/halflife-updated/pull/105) (Thanks malortie)
 * Fixed invalidated linked entities in node graph [#106](https://github.com/SamVanheer/halflife-updated/pull/106) (Thanks zaklaus)
 * Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
-* Renamed hl_wpn_glock.cpp to glock.cpp [#108](https://github.com/SamVanheer/halflife-updated/pull/108) (Thanks malortie)
+* Renamed hl_wpn_glock.cpp to glock.cpp [#108](https://github.com/SamVanheer/halflife-updated/pull/108) (Thanks malortie and JoelTroch for the Linux changes related to this)
 * Fixed default implementation of HasTarget not checking the right variable [#109](https://github.com/SamVanheer/halflife-updated/pull/109) (Thanks malortie)
 * Removed preprocessor checks for other games (Thanks malortie):
     * Team Fortress Classic [#110](https://github.com/SamVanheer/halflife-updated/pull/110)
