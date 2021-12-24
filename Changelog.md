@@ -99,6 +99,7 @@ Note: this beta has not been released yet.
     * Fixed use-after-free bug that could cause difficult to debug problems in (hopefully) theoretical cases: [#3214](https://github.com/ValveSoftware/halflife/issues/3214)
     * Optimized some of the code to be more efficient
     * Reworked the CBaseParticle class to use a simpler design
+* Fixed func_tanks not being usable [#125](https://github.com/SamVanheer/halflife-updated/pull/125) (Thanks suXinjke)
 
 ## Changes in V1.0.0 Beta 006
 
