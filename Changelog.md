@@ -92,6 +92,13 @@ Note: this beta has not been released yet.
     * Deathmatch Classic and Threewave [#115](https://github.com/SamVanheer/halflife-updated/pull/115)
 * Removed VS2017 projects [#118](https://github.com/SamVanheer/halflife-updated/issues/118)
 * Added new cvar flags for command filtering [#121](https://github.com/SamVanheer/halflife-updated/issues/121) (Thanks a1batross and vasiavasiavasia95)
+* Implemented particle manager in client library [#122](https://github.com/SamVanheer/halflife-updated/issues/122)
+    * This change fixes halflife issue [#2196](https://github.com/ValveSoftware/halflife/issues/2196) by embedding the particle manager in the client library. It also fixes compatibility issues caused by optimizations applied to the Vector type.
+    * Reworked particle memory management to allow far more particles to be allocated before crashing by running out of memory (previous limit was around 100 particles at the same time, new limit closer to 1 million). Fixes halflife [#1447](https://github.com/ValveSoftware/halflife/issues/1447)
+    * Fixed memory leak in the physics force list: halflife [#3213](https://github.com/ValveSoftware/halflife/issues/3213)
+    * Fixed use-after-free bug that could cause difficult to debug problems in (hopefully) theoretical cases: [#3214](https://github.com/ValveSoftware/halflife/issues/3214)
+    * Optimized some of the code to be more efficient
+    * Reworked the CBaseParticle class to use a simpler design
 
 ## Changes in V1.0.0 Beta 006
 
