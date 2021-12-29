@@ -101,6 +101,8 @@ Note: this beta has not been released yet.
     * Reworked the CBaseParticle class to use a simpler design
 * Fixed func_tanks not being usable [#125](https://github.com/SamVanheer/halflife-updated/pull/125) (Thanks suXinjke)
 * Fixed the crowbar damage always being calculated halved (halflife issue [#1600](https://github.com/ValveSoftware/halflife/pull/1600) (Thanks YaLTeR)
+* Fixed packing script creating empty directory in hd directory [#120](https://github.com/SamVanheer/halflife-updated/issues/120)
+* Rewrote installation scripts to use PowerShell
 
 ## Changes in V1.0.0 Beta 006
 
