@@ -104,6 +104,7 @@ Note: this beta has not been released yet.
 * Fixed packing script creating empty directory in hd directory [#120](https://github.com/SamVanheer/halflife-updated/issues/120)
 * Rewrote installation scripts to use PowerShell
 * Fixed V_CalcBob not initializing static variables [#126](https://github.com/SamVanheer/halflife-updated/issues/126)
+* Fixed case sensitivity of OpenGL header inclusion
 
 ## Changes in V1.0.0 Beta 006
 
