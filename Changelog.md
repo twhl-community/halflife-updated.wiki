@@ -106,6 +106,7 @@ Note: this beta has not been released yet.
 * Fixed V_CalcBob not initializing static variables [#126](https://github.com/SamVanheer/halflife-updated/issues/126)
 * Fixed case sensitivity of OpenGL header inclusion
 * Fixed reworked CGamePlayerEquip::KeyValue method [#128](https://github.com/SamVanheer/halflife-updated/issues/128)
+* Fixed tripmine viewmodel having wrong body on first pickup [#129](https://github.com/SamVanheer/halflife-updated/issues/129)
 
 ## Changes in V1.0.0 Beta 006
 
