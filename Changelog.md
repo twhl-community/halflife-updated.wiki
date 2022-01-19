@@ -107,6 +107,7 @@ Note: this beta has not been released yet.
 * Fixed case sensitivity of OpenGL header inclusion
 * Fixed reworked CGamePlayerEquip::KeyValue method [#128](https://github.com/SamVanheer/halflife-updated/issues/128)
 * Fixed tripmine viewmodel having wrong body on first pickup [#129](https://github.com/SamVanheer/halflife-updated/issues/129)
+* Fixed models stuttering due to client side interpolation (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228))
 
 ## Changes in V1.0.0 Beta 006
 
