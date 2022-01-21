@@ -2,16 +2,64 @@
 
 Note: this beta has not been released yet.
 
+### Bug fixes
+
 * Fixed cycler_sprite not saving [#43](https://github.com/SamVanheer/halflife-updated/issues/43)
 * Fixed rpg reload reading uninitialized variable [#42](https://github.com/SamVanheer/halflife-updated/issues/42)
-* Made event playback functions const correct [#41](https://github.com/SamVanheer/halflife-updated/issues/41)
-* Removed unused skiplocal parameter [#38](https://github.com/SamVanheer/halflife-updated/issues/38)
+* Fixed RPG client prediction results stored in wrong pointer [#67](https://github.com/SamVanheer/halflife-updated/pull/67) (Thanks malortie)
+* Fixed crossbow fire on empty sequence not playing [#68](https://github.com/SamVanheer/halflife-updated/pull/68) (Thanks malortie)
+* Fixed glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
+* Fixed func_rotating not reporting keyvalue spawnorigin as handled [#72](https://github.com/SamVanheer/halflife-updated/issues/72)
+* Fixed infodecal not reporting keyvalue texture as handled [#73](https://github.com/SamVanheer/halflife-updated/issues/73)
+* Fixed beam attachment invalidated on restore [#74](https://github.com/SamVanheer/halflife-updated/pull/74) (Thanks malortie)
+* Fixed Snark movetype being changed unconditionally (halflife issue [#3175](https://github.com/ValveSoftware/halflife/issues/3175))
+* Fixed Human Grunt checking enemy incorrectly in CheckMeleeAttack1 (halflife issue [#3176](https://github.com/ValveSoftware/halflife/issues/3176))
+* Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
+* Fixed speaker entity not handling invalid preset values correctly (halflife issue [#3178](https://github.com/ValveSoftware/halflife/issues/3178))
+* Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
+* Fixed crowbar not showing in weapon list if there are empty weapon slots with a lower id (halflife [#3181](https://github.com/ValveSoftware/halflife/issues/3181))
+* Fixed invalidated linked entities in node graph [#106](https://github.com/SamVanheer/halflife-updated/pull/106) (Thanks zaklaus)
+* Fixed default implementation of HasTarget not checking the right variable [#109](https://github.com/SamVanheer/halflife-updated/pull/109) (Thanks malortie)
+* Implemented particle manager in client library [#122](https://github.com/SamVanheer/halflife-updated/issues/122)
+    * This change fixes halflife issue [#2196](https://github.com/ValveSoftware/halflife/issues/2196) by embedding the particle manager in the client library. It also fixes compatibility issues caused by optimizations applied to the Vector type.
+    * Reworked particle memory management to allow far more particles to be allocated before crashing by running out of memory (previous limit was around 100 particles at the same time, new limit closer to 1 million). Fixes halflife [#1447](https://github.com/ValveSoftware/halflife/issues/1447)
+    * Fixed memory leak in the physics force list: halflife [#3213](https://github.com/ValveSoftware/halflife/issues/3213)
+    * Fixed use-after-free bug that could cause difficult to debug problems in (hopefully) theoretical cases: [#3214](https://github.com/ValveSoftware/halflife/issues/3214)
+    * Optimized some of the code to be more efficient
+    * Reworked the CBaseParticle class to use a simpler design
+* Fixed the crowbar damage always being calculated halved (halflife issue [#1600](https://github.com/ValveSoftware/halflife/pull/1600) (Thanks YaLTeR)
+* Fixed packing script creating empty directory in hd directory [#120](https://github.com/SamVanheer/halflife-updated/issues/120)
+* Fixed V_CalcBob not initializing static variables [#126](https://github.com/SamVanheer/halflife-updated/issues/126)
+* Fixed tripmine viewmodel having wrong body on first pickup [#129](https://github.com/SamVanheer/halflife-updated/issues/129)
+* Fixed models stuttering due to client side interpolation (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Uncle Mike, and vasiavasiavasia95 and Bacontsu for bringing this fix to my attention)
+* Fixed player physics hull sizes not initializing properly (halflife issue [#3229](https://github.com/ValveSoftware/halflife/issues/3229)) (Thanks vasiavasiavasia95)
+
+### Project changes
+
+* Rewrote installation scripts to use PowerShell
 * Enabled multiprocessor compilation for Windows builds [#39](https://github.com/SamVanheer/halflife-updated/issues/39)
 * Changed default toolset to non-XP compatible one and set Windows SDK version to W10 [#44](https://github.com/SamVanheer/halflife-updated/issues/44)
+* Added new cvar flags added by recent engine updates [#46](https://github.com/SamVanheer/halflife-updated/issues/46)
+* Added new cvar flags for command filtering [#121](https://github.com/SamVanheer/halflife-updated/issues/121) (Thanks a1batross and vasiavasiavasia95)
+* Set C++ standard to 17 [#85](https://github.com/SamVanheer/halflife-updated/issues/85)
+* Provided access to engine filesystem [#86](https://github.com/SamVanheer/halflife-updated/issues/86)
+* Use engine filesystem to load and save node graph files [#87](https://github.com/SamVanheer/halflife-updated/issues/87)
+* Define and use constants for maximum number of players and weapons [#96](https://github.com/SamVanheer/halflife-updated/issues/96)
+* Added support for saving and restoring 64 bit integers [#99](https://github.com/SamVanheer/halflife-updated/issues/99)
+* Added support for adding 64 weapons [#98](https://github.com/SamVanheer/halflife-updated/issues/98)
+* Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
+* Removed VS2017 projects [#118](https://github.com/SamVanheer/halflife-updated/issues/118)
+* Fixed func_tanks not being usable [#125](https://github.com/SamVanheer/halflife-updated/pull/125) (Thanks suXinjke)
+* Fixed case sensitivity of OpenGL header inclusion
+* Fixed reworked CGamePlayerEquip::KeyValue method [#128](https://github.com/SamVanheer/halflife-updated/issues/128)
+
+### Code cleanup
+
+* Made event playback functions const correct [#41](https://github.com/SamVanheer/halflife-updated/issues/41)
+* Removed unused skiplocal parameter [#38](https://github.com/SamVanheer/halflife-updated/issues/38)
 * Made CBaseEntity debug setters const correct
 * Made HUD string drawing methods const correct
 * Improved const correctness in engine APIs
-* Added new cvar flags added by recent engine updates [#46](https://github.com/SamVanheer/halflife-updated/issues/46)
 * Removed obsolete preprocessor macro checks [#47](https://github.com/SamVanheer/halflife-updated/issues/47)
 * Cleaned up uses of the node graph global [#48](https://github.com/SamVanheer/halflife-updated/issues/48)
 * Disabled as many Windows.h dependencies as possible [#49](https://github.com/SamVanheer/halflife-updated/issues/49)
@@ -32,13 +80,7 @@ Note: this beta has not been released yet.
 * Removed useless try-catch statement in command menu parsing code [#64](https://github.com/SamVanheer/halflife-updated/issues/64)
 * Reworked some uses of platform-specific code to be cross-platform [#59](https://github.com/SamVanheer/halflife-updated/issues/59)
 * Save FIELD_BOOLEAN as byte array [#65](https://github.com/SamVanheer/halflife-updated/issues/65)
-* Fixed RPG client prediction results stored in wrong pointer [#67](https://github.com/SamVanheer/halflife-updated/pull/67) (Thanks malortie)
-* Fixed crossbow fire on empty sequence not playing [#68](https://github.com/SamVanheer/halflife-updated/pull/68) (Thanks malortie)
-* Fixed glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
 * Reworked operator new and delete overloads to allocate memory directly [#71](https://github.com/SamVanheer/halflife-updated/issues/71)
-* Fixed func_rotating not reporting keyvalue spawnorigin as handled [#72](https://github.com/SamVanheer/halflife-updated/issues/72)
-* Fixed infodecal not reporting keyvalue texture as handled [#73](https://github.com/SamVanheer/halflife-updated/issues/73)
-* Fixed beam attachment invalidated on restore [#74](https://github.com/SamVanheer/halflife-updated/pull/74) (Thanks malortie)
 * Removed identical line in conditional statement [#75](https://github.com/SamVanheer/halflife-updated/pull/75) (Thanks malortie)
 * Removed unused files (Thanks malortie):
     * AI_BaseNPC_Schedule.cpp [#77](https://github.com/SamVanheer/halflife-updated/pull/77)
@@ -47,14 +89,10 @@ Note: this beta has not been released yet.
     * MOTD.cpp [#81](https://github.com/SamVanheer/halflife-updated/pull/81)
     * scoreboard.cpp [#82](https://github.com/SamVanheer/halflife-updated/pull/82)
 * Removed DMC and Ricochet VS 2017 projects to match removal of VS 2019 projects [#79](https://github.com/SamVanheer/halflife-updated/pull/79) (Thanks malortie)
-* Fixed Snark movetype being changed unconditionally (halflife issue [#3175](https://github.com/ValveSoftware/halflife/issues/3175))
 * Fixed invalid conversions between bool and other types [#69](https://github.com/SamVanheer/halflife-updated/issues/69)
 * Reworked all uses of int and int-like types to use bool when the value is boolean [#83](https://github.com/SamVanheer/halflife-updated/issues/83)
 * Enabled certain Clang-tidy checks [#66](https://github.com/SamVanheer/halflife-updated/issues/66)
 * Formatted all files and added clang-format configuration file [#84](https://github.com/SamVanheer/halflife-updated/issues/84)
-* Set C++ standard to 17 [#85](https://github.com/SamVanheer/halflife-updated/issues/85)
-* Provided access to engine filesystem [#86](https://github.com/SamVanheer/halflife-updated/issues/86)
-* Use engine filesystem to load and save node graph files [#87](https://github.com/SamVanheer/halflife-updated/issues/87)
 * Removed unused types [#88](https://github.com/SamVanheer/halflife-updated/issues/88)
 * Removed unused globals and duplicate global variable forward declarations [#89](https://github.com/SamVanheer/halflife-updated/issues/89)
 * Removed obsolete interface APIs [#90](https://github.com/SamVanheer/halflife-updated/issues/90)
@@ -62,16 +100,8 @@ Note: this beta has not been released yet.
 * Fixed or silence compiler warnings [#91](https://github.com/SamVanheer/halflife-updated/issues/91)
 * Removed unused VGUI1 code in vgui_int.cpp [#93](https://github.com/SamVanheer/halflife-updated/issues/93)
 * Reworked CSave & CRestore to eliminate null data pointers [#94](https://github.com/SamVanheer/halflife-updated/issues/94)
-* Fixed Human Grunt checking enemy incorrectly in CheckMeleeAttack1 (halflife issue [#3176](https://github.com/ValveSoftware/halflife/issues/3176))
-* Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
 * Reworked mouse thread code to use standard types [#95](https://github.com/SamVanheer/halflife-updated/issues/95)
-* Fixed speaker entity not handling invalid preset values correctly (halflife issue [#3178](https://github.com/ValveSoftware/halflife/issues/3178))
 * Replaced stackalloc-based saytext code with fixed-size buffer to avoid using alloca (halflife issue [#3179](https://github.com/ValveSoftware/halflife/issues/3179))
-* Define and use constants for maximum number of players and weapons [#96](https://github.com/SamVanheer/halflife-updated/issues/96)
-* Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
-* Added support for saving and restoring 64 bit integers [#99](https://github.com/SamVanheer/halflife-updated/issues/99)
-* Fixed crowbar not showing in weapon list if there are empty weapon slots with a lower id (halflife [#3181](https://github.com/ValveSoftware/halflife/issues/3181))
-* Added support for adding 64 weapons [#98](https://github.com/SamVanheer/halflife-updated/issues/98)
 * Use sound array macros (Thanks malortie):
     * Alien grunt [#100](https://github.com/SamVanheer/halflife-updated/pull/100)
     * Gargantua [#101](https://github.com/SamVanheer/halflife-updated/pull/101)
@@ -79,10 +109,7 @@ Note: this beta has not been released yet.
     * Leech [#103](https://github.com/SamVanheer/halflife-updated/pull/103)
     * Zombie [#104](https://github.com/SamVanheer/halflife-updated/pull/104)
 * Removed unused variables in the client side event playback code [#105](https://github.com/SamVanheer/halflife-updated/pull/105) (Thanks malortie)
-* Fixed invalidated linked entities in node graph [#106](https://github.com/SamVanheer/halflife-updated/pull/106) (Thanks zaklaus)
-* Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
 * Renamed hl_wpn_glock.cpp to glock.cpp [#108](https://github.com/SamVanheer/halflife-updated/pull/108) (Thanks malortie and JoelTroch for the Linux changes related to this)
-* Fixed default implementation of HasTarget not checking the right variable [#109](https://github.com/SamVanheer/halflife-updated/pull/109) (Thanks malortie)
 * Removed preprocessor checks for other games (Thanks malortie):
     * Team Fortress Classic [#110](https://github.com/SamVanheer/halflife-updated/pull/110)
     * Condition Zero [#111](https://github.com/SamVanheer/halflife-updated/pull/111)
@@ -90,25 +117,6 @@ Note: this beta has not been released yet.
     * Day Of Defeat [#113](https://github.com/SamVanheer/halflife-updated/pull/113)
     * Blue Shift [#114](https://github.com/SamVanheer/halflife-updated/pull/114)
     * Deathmatch Classic and Threewave [#115](https://github.com/SamVanheer/halflife-updated/pull/115)
-* Removed VS2017 projects [#118](https://github.com/SamVanheer/halflife-updated/issues/118)
-* Added new cvar flags for command filtering [#121](https://github.com/SamVanheer/halflife-updated/issues/121) (Thanks a1batross and vasiavasiavasia95)
-* Implemented particle manager in client library [#122](https://github.com/SamVanheer/halflife-updated/issues/122)
-    * This change fixes halflife issue [#2196](https://github.com/ValveSoftware/halflife/issues/2196) by embedding the particle manager in the client library. It also fixes compatibility issues caused by optimizations applied to the Vector type.
-    * Reworked particle memory management to allow far more particles to be allocated before crashing by running out of memory (previous limit was around 100 particles at the same time, new limit closer to 1 million). Fixes halflife [#1447](https://github.com/ValveSoftware/halflife/issues/1447)
-    * Fixed memory leak in the physics force list: halflife [#3213](https://github.com/ValveSoftware/halflife/issues/3213)
-    * Fixed use-after-free bug that could cause difficult to debug problems in (hopefully) theoretical cases: [#3214](https://github.com/ValveSoftware/halflife/issues/3214)
-    * Optimized some of the code to be more efficient
-    * Reworked the CBaseParticle class to use a simpler design
-* Fixed func_tanks not being usable [#125](https://github.com/SamVanheer/halflife-updated/pull/125) (Thanks suXinjke)
-* Fixed the crowbar damage always being calculated halved (halflife issue [#1600](https://github.com/ValveSoftware/halflife/pull/1600) (Thanks YaLTeR)
-* Fixed packing script creating empty directory in hd directory [#120](https://github.com/SamVanheer/halflife-updated/issues/120)
-* Rewrote installation scripts to use PowerShell
-* Fixed V_CalcBob not initializing static variables [#126](https://github.com/SamVanheer/halflife-updated/issues/126)
-* Fixed case sensitivity of OpenGL header inclusion
-* Fixed reworked CGamePlayerEquip::KeyValue method [#128](https://github.com/SamVanheer/halflife-updated/issues/128)
-* Fixed tripmine viewmodel having wrong body on first pickup [#129](https://github.com/SamVanheer/halflife-updated/issues/129)
-* Fixed models stuttering due to client side interpolation (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Uncle Mike, and vasiavasiavasia95 and Bacontsu for bringing this fix to my attention)
-* Fixed player physics hull sizes not initializing properly (halflife issue [#3229](https://github.com/ValveSoftware/halflife/issues/3229)) (Thanks vasiavasiavasia95)
 
 ## Changes in V1.0.0 Beta 006
 
