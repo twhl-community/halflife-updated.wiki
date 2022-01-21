@@ -108,6 +108,7 @@ Note: this beta has not been released yet.
 * Fixed reworked CGamePlayerEquip::KeyValue method [#128](https://github.com/SamVanheer/halflife-updated/issues/128)
 * Fixed tripmine viewmodel having wrong body on first pickup [#129](https://github.com/SamVanheer/halflife-updated/issues/129)
 * Fixed models stuttering due to client side interpolation (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Uncle Mike, and vasiavasiavasia95 and Bacontsu for bringing this fix to my attention)
+* Fixed player physics hull sizes not initializing properly (halflife issue [#3229](https://github.com/ValveSoftware/halflife/issues/3229)) (Thanks vasiavasiavasia95)
 
 ## Changes in V1.0.0 Beta 006
 
