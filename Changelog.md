@@ -1,7 +1,5 @@
 ## Changes in V1.0.0 Beta 007
 
-Note: this beta has not been released yet.
-
 ### Bug fixes
 
 * Fixed cycler_sprite not saving [#43](https://github.com/SamVanheer/halflife-updated/issues/43)
