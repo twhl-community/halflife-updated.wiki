@@ -4,6 +4,7 @@ Note: this beta has not been released yet.
 
 * Fixed crowbar playing back swing events twice sometimes (halflife issue [#3230](https://github.com/ValveSoftware/halflife/issues/3230))
 * Fixed weapon empty sound playing twice (halflife issue [#3231](https://github.com/ValveSoftware/halflife/issues/3231))
+* Fixed Egon gun stop sound playing twice Resolves (halflife issue [#3232](https://github.com/ValveSoftware/halflife/issues/3232))
 
 ## Changes in V1.0.0 Beta 007
 
