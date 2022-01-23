@@ -1,3 +1,10 @@
+## Changes in V1.0.0 Beta 008
+
+Note: this beta has not been released yet.
+
+* Fixed crowbar playing back swing events twice sometimes (halflife issue [#3230](Fix crowbar playing back swing events twice sometimes
+Resolves ValveSoftware/halflife#3230))
+
 ## Changes in V1.0.0 Beta 007
 
 ### Bug fixes
