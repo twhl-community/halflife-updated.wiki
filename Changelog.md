@@ -4,7 +4,7 @@ Note: this beta has not been released yet.
 
 * Fixed crowbar playing back swing events twice sometimes (halflife issue [#3230](https://github.com/ValveSoftware/halflife/issues/3230))
 * Fixed weapon empty sound playing twice (halflife issue [#3231](https://github.com/ValveSoftware/halflife/issues/3231))
-* Fixed Egon gun stop sound playing twice Resolves (halflife issue [#3232](https://github.com/ValveSoftware/halflife/issues/3232))
+* Fixed Egon gun stop sound playing twice (halflife issue [#3232](https://github.com/ValveSoftware/halflife/issues/3232))
 * Fixed Gauss sound not stopping when players are not in the PAS (halflife issue [#3233](https://github.com/ValveSoftware/halflife/issues/3233))
 * Fixed command menu text not being localized (halflife issue [#2387](https://github.com/ValveSoftware/halflife/issues/2387))
 * Fixed localization function cutting off text (halflife issue [#2608](https://github.com/ValveSoftware/halflife/issues/2608))
