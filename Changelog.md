@@ -12,6 +12,7 @@ Note: this beta has not been released yet.
 * Print the "SayText" messages instantly in the console (halflife issue [#1440](https://github.com/ValveSoftware/halflife/issues/1440))
 * Fixed status bar accepting out of range indices (halflife issue [#3242](https://github.com/ValveSoftware/halflife/issues/3242))
 * Fixed explosions going through walls in certain cases (halflife issue [#3244](https://github.com/ValveSoftware/halflife/issues/3244))
+* Fixed tripmine beams not using correctly start position sometimes (halflife issue [#1670](https://github.com/ValveSoftware/halflife/issues/1670))
 
 ## Changes in V1.0.0 Beta 007
 
