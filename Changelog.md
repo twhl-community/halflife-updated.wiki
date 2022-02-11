@@ -2,17 +2,22 @@
 
 Note: this beta has not been released yet.
 
+### Bug fixes
+
 * Fixed crowbar playing back swing events twice sometimes (halflife issue [#3230](https://github.com/ValveSoftware/halflife/issues/3230))
 * Fixed weapon empty sound playing twice (halflife issue [#3231](https://github.com/ValveSoftware/halflife/issues/3231))
 * Fixed Gauss sound not stopping when players are not in the PAS (halflife issue [#3233](https://github.com/ValveSoftware/halflife/issues/3233))
 * Fixed command menu text not being localized (halflife issue [#2387](https://github.com/ValveSoftware/halflife/issues/2387))
 * Fixed localization function cutting off text (halflife issue [#2608](https://github.com/ValveSoftware/halflife/issues/2608))
 * Fixed chat text sometimes using the wrong color (halflife issue [#3240](https://github.com/ValveSoftware/halflife/issues/3240))
-* Print the "SayText" messages instantly in the console (halflife issue [#1440](https://github.com/ValveSoftware/halflife/issues/1440))
 * Fixed status bar accepting out of range indices (halflife issue [#3242](https://github.com/ValveSoftware/halflife/issues/3242))
 * Fixed explosions going through walls in certain cases (halflife issue [#3244](https://github.com/ValveSoftware/halflife/issues/3244))
 * Fixed tripmine beams not using correctly start position sometimes (halflife issue [#1670](https://github.com/ValveSoftware/halflife/issues/1670)) (Thanks vasiavasiavasia95)
 * Fixed trip mine laser beam duplicating after going back and forth through level changes (halflife issue [#3245](https://github.com/ValveSoftware/halflife/issues/3245)) (Thanks vasiavasiavasia95)
+
+### UX improvements
+
+* Print the "SayText" messages instantly in the console (halflife issue [#1440](https://github.com/ValveSoftware/halflife/issues/1440))
 
 ## Changes in V1.0.0 Beta 007
 
