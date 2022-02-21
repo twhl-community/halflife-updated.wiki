@@ -1,3 +1,11 @@
+## Changes in V1.0.0 Beta 009
+
+Note: this beta has not been released yet.
+
+### Weapons
+
+* Allow weapons to network data as needed
+
 ## Changes in V1.0.0 Beta 008
 
 ### Bug fixes
