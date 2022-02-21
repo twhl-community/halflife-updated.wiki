@@ -5,6 +5,7 @@ Note: this beta has not been released yet.
 ### Weapons
 
 * Allow weapons to network data as needed
+* Fixed chainsaw hornetgun sounds and mostly fixed hornetgun not playing firing animation (halflife issue [#556](https://github.com/ValveSoftware/halflife/issues/556))
 
 ## Changes in V1.0.0 Beta 008
 
