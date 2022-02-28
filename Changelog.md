@@ -10,6 +10,7 @@ Note: this beta has not been released yet.
 ### Bug fixes
 
 * Fixed hornets crashing the game if they hit you after a level transition (halflife issue [#1598](https://github.com/ValveSoftware/halflife/pull/1598))
+* Fixed UTIL_IsServer returning inverted value [#130](https://github.com/SamVanheer/halflife-updated/issues/130) (Thanks tmp64)
 
 ## Changes in V1.0.0 Beta 008
 
