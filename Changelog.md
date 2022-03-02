@@ -11,6 +11,7 @@ Note: this beta has not been released yet.
 * Fixed picking up weapons that give free/regenerating ammo sometimes showing weapon icon as red (halflife issue [#3250](https://github.com/ValveSoftware/halflife/issues/3250))
 * Fixed hand grenades staying primed when switching away or dropping the weapon (halflife issue [#3251](https://github.com/ValveSoftware/halflife/issues/3251))
 * Don't give player exhaustible weapon if it has no ammo left [#131](https://github.com/SamVanheer/halflife-updated/issues/131)
+* Applied Opposing Force weapon prediction timing fix to Half-Life (halflife issue [#3252](https://github.com/ValveSoftware/halflife/issues/3252))
 
 ### Bug fixes
 
