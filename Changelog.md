@@ -15,6 +15,7 @@ Note: this beta has not been released yet.
 * Applied Opposing Force weapon prediction timing fix to Half-Life (halflife issue [#3252](https://github.com/ValveSoftware/halflife/issues/3252))
 * Fixed event code crashing if weapon prediction is disabled [#132](https://github.com/SamVanheer/halflife-updated/issues/132)
 * Automatically switch away from exhaustible weapons that have no ammo left [#133](https://github.com/SamVanheer/halflife-updated/issues/133)
+* Fixed controlling a func_tank with empty weapon deploying invisible weapon when stopping control [#134](https://github.com/SamVanheer/halflife-updated/issues/134)
 
 ### Bug fixes
 
