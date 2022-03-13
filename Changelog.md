@@ -14,6 +14,7 @@ Note: this beta has not been released yet.
 * Don't give player exhaustible weapon if it has no ammo left [#131](https://github.com/SamVanheer/halflife-updated/issues/131)
 * Applied Opposing Force weapon prediction timing fix to Half-Life (halflife issue [#3252](https://github.com/ValveSoftware/halflife/issues/3252))
 * Fixed event code crashing if weapon prediction is disabled [#132](https://github.com/SamVanheer/halflife-updated/issues/132)
+* Automatically switch away from exhaustible weapons that have no ammo left [#133](https://github.com/SamVanheer/halflife-updated/issues/133)
 
 ### Bug fixes
 
