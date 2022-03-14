@@ -24,6 +24,10 @@ Note: this beta has not been released yet.
 * Fixed m_rawinput changes not taking effect if a new map has started and less time has passed than on any previous map or if weapon prediction is disabled (halflife issue [#3255](https://github.com/ValveSoftware/halflife/issues/3255))
 * Fixed FL_FAKECLIENT flag being cleared in some places (halflife issue [#3256](https://github.com/ValveSoftware/halflife/issues/3256))
 
+### Project changes
+
+* Rewrote the installation and packing scripts to use C#
+
 ## Changes in V1.0.0 Beta 008
 
 ### Bug fixes
