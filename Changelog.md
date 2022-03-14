@@ -1,6 +1,12 @@
-## Changes in V1.0.0 Beta 009
+## Changes in V1.0.0 Beta 010
 
 Note: this beta has not been released yet.
+
+### Bug fixes
+
+* Fixed Osprey crashing if it has no valid target (halflife issue [#3259](https://github.com/ValveSoftware/halflife/issues/3259))
+
+## Changes in V1.0.0 Beta 009
 
 ### Weapons
 
