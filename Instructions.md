@@ -1,6 +1,9 @@
 ## Prerequisites
 
-Half-Life Updated is currently available only on Windows. The system requirements are the same as Half-Life itself.
+Half-Life Updated is currently available only on Windows.
+
+System requirements:
+* Windows 7 or newer
 
 ## Installing Half-Life Updated
 
