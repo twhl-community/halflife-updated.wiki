@@ -16,6 +16,8 @@ Note: this beta has not been released yet.
 * Fixed symlinks to Linux and MacOS builds of SDL2 [#137](https://github.com/SamVanheer/halflife-updated/pull/137) (Thanks MegaBrutal)
 * Upgraded tool projects to use Visual Studio 2019, fixed as many warnings as possible, all tools aside from smdlexp compile, all tools compiled as C++, most tools work as intended [#138](https://github.com/SamVanheer/halflife-updated/issues/138) (Thanks fel1x-developer for helping with this work)
     * Fixed missing archtypes.h header include [#136](https://github.com/SamVanheer/halflife-updated/issues/136)
+    * Updated readme.txt for latest methods installing MFC, smdlexp and SDL2 [#140](https://github.com/SamVanheer/halflife-updated/pull/140) (Thanks fel1x-developer)
+    * Deleted Makefiles and libraries for MacOS X (Half-Life 1 is 32 bit, no longer supported by MacOS) [#141](https://github.com/SamVanheer/halflife-updated/pull/141) (Thanks fel1x-developer)
 
 ## Changes in V1.0.0 Beta 009
 
