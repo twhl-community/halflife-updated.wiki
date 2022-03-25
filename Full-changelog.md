@@ -8,22 +8,22 @@ TODO: add beta 010 changes when it has released.
 
 ### General
 
-* Fixed crash when switching back to last item when item was removed (halflife issue [[#1815|https://github.com/ValveSoftware/halflife/issues/1815]])
-* Implemented cl_autowepswitch cvar (halflife issues [[#169|https://github.com/ValveSoftware/halflife/issues/169]] and [[#2749|https://github.com/ValveSoftware/halflife/issues/2749]])
-* Fixed server not staying in sync with client when handling weapon attack times (halflife issue [[#1621|https://github.com/ValveSoftware/halflife/issues/1621]])
-* Use MAX_WEAPONS for array of weapons (halflife issue [[#3030|https://github.com/ValveSoftware/halflife/issues/3030]])
+* Fixed crash when switching back to last item when item was removed (halflife issue [#1815](https://github.com/ValveSoftware/halflife/issues/1815))
+* Implemented cl_autowepswitch cvar (halflife issues [#169](https://github.com/ValveSoftware/halflife/issues/169) and [#2749](https://github.com/ValveSoftware/halflife/issues/2749))
+* Fixed server not staying in sync with client when handling weapon attack times (halflife issue [#1621](https://github.com/ValveSoftware/halflife/issues/1621))
+* Use MAX_WEAPONS for array of weapons (halflife issue [#3030](https://github.com/ValveSoftware/halflife/issues/3030))
 * Added support for adding 64 weapons [#98](https://github.com/SamVanheer/halflife-updated/issues/98)
-* Fixed not being able to reload weapons after loading a save game (halflife issue [[#1707|https://github.com/ValveSoftware/halflife/issues/1707]])
-* Always return m_iSecondaryAmmoType from CBasePlayerWeapon::SecondaryAmmoIndex (halflife issue [[#3029|https://github.com/ValveSoftware/halflife/issues/3029]])
-* Fixed weapon prediction allowing multiple reload actions instead of just one (halflife issue [[#2301|https://github.com/ValveSoftware/halflife/issues/2301]])
-* Fixed weapon being left behind when picking up ammo from it (halflife issue [[#3027|https://github.com/ValveSoftware/halflife/issues/3027]])
-* Fixed autoaim angles not resetting if autoaim is disabled while aiming at a target (halflife issue [[#966|https://github.com/ValveSoftware/halflife/issues/966]])
-* Re-implemented view model tilt (halflife issue [[#1544|https://github.com/ValveSoftware/halflife/issues/1544]])
+* Fixed not being able to reload weapons after loading a save game (halflife issue [#1707](https://github.com/ValveSoftware/halflife/issues/1707))
+* Always return m_iSecondaryAmmoType from CBasePlayerWeapon::SecondaryAmmoIndex (halflife issue [#3029](https://github.com/ValveSoftware/halflife/issues/3029))
+* Fixed weapon prediction allowing multiple reload actions instead of just one (halflife issue [#2301](https://github.com/ValveSoftware/halflife/issues/2301))
+* Fixed weapon being left behind when picking up ammo from it (halflife issue [#3027](https://github.com/ValveSoftware/halflife/issues/3027))
+* Fixed autoaim angles not resetting if autoaim is disabled while aiming at a target (halflife issue [#966](https://github.com/ValveSoftware/halflife/issues/966))
+* Re-implemented view model tilt (halflife issue [#1544](https://github.com/ValveSoftware/halflife/issues/1544))
     * Cvar `cl_bobtilt` controls this feature (default off), and can be changed in the Multiplayer Advanced dialog
-* Removed all uses of pev->fov to simplify changing fov, and always let the server set the fov to ensure it restores correctly (halflife issue [[#3044|https://github.com/ValveSoftware/halflife/issues/3044]])
-* Switch to no weapon if retired weapon could not be switched from (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
-* Ensured PrimaryAmmoIndex & SecondaryAmmoIndex return valid values (halflife issue [[#3073|https://github.com/ValveSoftware/halflife/issues/3073]])
-* Initialize ItemInfoArray & AmmoInfoArray on the client (halflife issue [[#3071|https://github.com/ValveSoftware/halflife/issues/3071]])
+* Removed all uses of pev->fov to simplify changing fov, and always let the server set the fov to ensure it restores correctly (halflife issue [#3044](https://github.com/ValveSoftware/halflife/issues/3044))
+* Switch to no weapon if retired weapon could not be switched from (halflife issue [#2495](https://github.com/ValveSoftware/halflife/issues/2495))
+* Ensured PrimaryAmmoIndex & SecondaryAmmoIndex return valid values (halflife issue [#3073](https://github.com/ValveSoftware/halflife/issues/3073))
+* Initialize ItemInfoArray & AmmoInfoArray on the client (halflife issue [#3071](https://github.com/ValveSoftware/halflife/issues/3071))
 * Use cached item info for client predicted reloads
 * Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
 * Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
@@ -38,8 +38,8 @@ TODO: add beta 010 changes when it has released.
 
 ### Crowbar
 
-* Fixed chainsaw Crowbar effect when hitting corpse (halflife issue [[#2590|https://github.com/ValveSoftware/halflife/issues/2590]])
-* Fixed Crowbar using wrong time base for swing think (halflife issue [[#2296|https://github.com/ValveSoftware/halflife/issues/2296]])
+* Fixed chainsaw Crowbar effect when hitting corpse (halflife issue [#2590](https://github.com/ValveSoftware/halflife/issues/2590))
+* Fixed Crowbar using wrong time base for swing think (halflife issue [#2296](https://github.com/ValveSoftware/halflife/issues/2296))
 * Fixed crowbar not showing in weapon list if there are empty weapon slots with a lower id (halflife [#3181](https://github.com/ValveSoftware/halflife/issues/3181))
 * Fixed the Crowbar damage always being calculated halved (halflife issue [#1600](https://github.com/ValveSoftware/halflife/pull/1600) (Thanks YaLTeR)
 * Fixed Crowbar playing back swing events twice sometimes (halflife issue [#3230](https://github.com/ValveSoftware/halflife/issues/3230))
@@ -49,44 +49,44 @@ TODO: add beta 010 changes when it has released.
 * Fixed Glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
 
 ### Python (357)
-* Fixed Python glitching animation when holding primary attack with empty magazine (halflife issue [[3028|https://github.com/ValveSoftware/halflife/issues/3028]])
+* Fixed Python glitching animation when holding primary attack with empty magazine (halflife issue [3028](https://github.com/ValveSoftware/halflife/issues/3028))
 * Fixed Python having wrong body sometimes when weapon prediction is enabled
-* Fixed Python repeatedly playing dry fire sound (halflife issue [[#617|https://github.com/ValveSoftware/halflife/issues/617]])
-* Removed m_fInZoom from Python to ensure zoom state restores correctly (halflife issue [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
+* Fixed Python repeatedly playing dry fire sound (halflife issue [#617](https://github.com/ValveSoftware/halflife/issues/617))
+* Removed m_fInZoom from Python to ensure zoom state restores correctly (halflife issue [#3045](https://github.com/ValveSoftware/halflife/issues/3045))
 
 ### MP5
-* Fixed MP5 using wrong spread values for multiplayer and singleplayer (halflife issue [[#2095|https://github.com/ValveSoftware/halflife/issues/2095]])
-* Fixed MP5 autoswitching when primary ammo is depleted, even if player still has secondary ammo (halflife issue [[#3001|https://github.com/ValveSoftware/halflife/issues/3001]])
+* Fixed MP5 using wrong spread values for multiplayer and singleplayer (halflife issue [#2095](https://github.com/ValveSoftware/halflife/issues/2095))
+* Fixed MP5 autoswitching when primary ammo is depleted, even if player still has secondary ammo (halflife issue [#3001](https://github.com/ValveSoftware/halflife/issues/3001))
 
 ### Shotgun
 
-* Fixed Shotgun pump sound not playing when holding down attack or when shooting last shell (halflife issue [[#617|https://github.com/ValveSoftware/halflife/issues/617]])
+* Fixed Shotgun pump sound not playing when holding down attack or when shooting last shell (halflife issue [#617](https://github.com/ValveSoftware/halflife/issues/617))
 
 ### Crossbow
 * Fixed Crossbow fire on empty sequence not playing [#68](https://github.com/SamVanheer/halflife-updated/pull/68) (Thanks malortie)
-* Removed m_fInZoom from Crossbow to ensure zoom state restores correctly (halflife issue [[#3045|https://github.com/ValveSoftware/halflife/issues/3045]])
+* Removed m_fInZoom from Crossbow to ensure zoom state restores correctly (halflife issue [#3045](https://github.com/ValveSoftware/halflife/issues/3045))
 
 ### RPG
 
 * Fixed RPG reload reading uninitialized variable [#42](https://github.com/SamVanheer/halflife-updated/issues/42)
 * Fixed RPG client prediction results stored in wrong pointer [#67](https://github.com/SamVanheer/halflife-updated/pull/67) (Thanks malortie)
-* Fixed a bug that could cause a crash if an RPG weapon were removed from a player while a rocket fired from it is in flight (halflife issue [[#1719|https://github.com/ValveSoftware/halflife/issues/1719]])
-* Fixed incorrect idle time values for RPG fidget animations (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
-* Fixed RPG empty sound playing constantly (halflife issue [[#617|https://github.com/ValveSoftware/halflife/issues/617]])
+* Fixed a bug that could cause a crash if an RPG weapon were removed from a player while a rocket fired from it is in flight (halflife issue [#1719](https://github.com/ValveSoftware/halflife/issues/1719))
+* Fixed incorrect idle time values for RPG fidget animations (halflife issue [#2495](https://github.com/ValveSoftware/halflife/issues/2495))
+* Fixed RPG empty sound playing constantly (halflife issue [#617](https://github.com/ValveSoftware/halflife/issues/617))
 
 ### Gauss gun
 
-* Fixed Gauss gun beams having wrong color and brightness compared to WON (halflife issue [[#2865|https://github.com/ValveSoftware/halflife/issues/2865]])
-* Fixed Gauss gun beams going in the wrong direction when player is viewing themselves through a camera (halflife issue [[#1744|https://github.com/ValveSoftware/halflife/issues/1744]])
+* Fixed Gauss gun beams having wrong color and brightness compared to WON (halflife issue [#2865](https://github.com/ValveSoftware/halflife/issues/2865))
+* Fixed Gauss gun beams going in the wrong direction when player is viewing themselves through a camera (halflife issue [#1744](https://github.com/ValveSoftware/halflife/issues/1744))
 * Fixed Gauss gun sound not stopping when players are not in the PAS (halflife issue [#3233](https://github.com/ValveSoftware/halflife/issues/3233))
 * Fixed Gauss charge sound not always being reset (halflife issue [#3188](https://github.com/ValveSoftware/halflife/issues/3188))
 
 ### Egon gun
 
-* Fixed Egon creating fake beam when holding secondary attack key (halflife issue [[#2612|https://github.com/ValveSoftware/halflife/issues/2612]])
-* Fixed Egon looping fire sound playing twice sometimes (halflife issue [[#1750|https://github.com/ValveSoftware/halflife/issues/1750]])
-* Fixed Egon gun beam colors being too bright (halflife issue [[#3033|https://github.com/ValveSoftware/halflife/issues/3033]])
-* Fixed Egon flare sprite not showing (halflife issue [[#3066|https://github.com/ValveSoftware/halflife/issues/3066]])
+* Fixed Egon creating fake beam when holding secondary attack key (halflife issue [#2612](https://github.com/ValveSoftware/halflife/issues/2612))
+* Fixed Egon looping fire sound playing twice sometimes (halflife issue [#1750](https://github.com/ValveSoftware/halflife/issues/1750))
+* Fixed Egon gun beam colors being too bright (halflife issue [#3033](https://github.com/ValveSoftware/halflife/issues/3033))
+* Fixed Egon flare sprite not showing (halflife issue [#3066](https://github.com/ValveSoftware/halflife/issues/3066))
 
 ### Hornet gun
 
@@ -95,12 +95,12 @@ TODO: add beta 010 changes when it has released.
 
 ### Hand grenade
 
-* Fixed Hand grenade not playing deploy animation after finishing a throw (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
+* Fixed Hand grenade not playing deploy animation after finishing a throw (halflife issue [#2495](https://github.com/ValveSoftware/halflife/issues/2495))
 * Fixed Hand grenades staying primed when switching away or dropping the weapon (halflife issue [#3251](https://github.com/ValveSoftware/halflife/issues/3251))
 
 ### Satchel charge
 
-* Fixed incorrect idle time values for Satchel deploy animations (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
+* Fixed incorrect idle time values for Satchel deploy animations (halflife issue [#2495](https://github.com/ValveSoftware/halflife/issues/2495))
 
 ### Tripmine
 
@@ -109,24 +109,24 @@ TODO: add beta 010 changes when it has released.
 * Fixed Tripmine laser beam duplicating after going back and forth through level changes (halflife issue [#3245](https://github.com/ValveSoftware/halflife/issues/3245)) (Thanks vasiavasiavasia95)
 
 ### Snark grenade
-* Fixed incorrect idle time values for Snark grenade deploy animations (halflife issue [[#2495|https://github.com/ValveSoftware/halflife/issues/2495]])
+* Fixed incorrect idle time values for Snark grenade deploy animations (halflife issue [#2495](https://github.com/ValveSoftware/halflife/issues/2495))
 
 ## NPCs
 
 ### General
 
-* Use fps-independent frametime for NPC pitch & yaw adjustments (halflife issue [[#2458|https://github.com/ValveSoftware/halflife/issues/2458]])
-* Fixed monsters being resurrected if triggered while dying (halflife issue [[#3061|https://github.com/ValveSoftware/halflife/issues/3061]])
+* Use fps-independent frametime for NPC pitch & yaw adjustments (halflife issue [#2458](https://github.com/ValveSoftware/halflife/issues/2458))
+* Fixed monsters being resurrected if triggered while dying (halflife issue [#3061](https://github.com/ValveSoftware/halflife/issues/3061))
 * Made IsFacing non-static so it can be used in other source files
-* Fixed incorrect check for monster gag spawnflag (halflife issue [[#3076|https://github.com/ValveSoftware/halflife/issues/3076]])
+* Fixed incorrect check for monster gag spawnflag (halflife issue [#3076](https://github.com/ValveSoftware/halflife/issues/3076))
 * Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
 
 ### Specific NPCs
 
-* Added null check to Bullsquid spit attack animation event to prevent crash if enemy pointer is cleared between animation start and animation event occurrence (halflife issue [[#2834|https://github.com/ValveSoftware/halflife/issues/2834]])
-* Made Scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [[#2982|https://github.com/ValveSoftware/halflife/issues/2982]]) (Thanks NongBenz)
-* Fixed Human Grunt shotgun damage not using correct skill values (halflife issue [[#3046|https://github.com/ValveSoftware/halflife/issues/3046]])
-* Fixed Gargantua stomp attack being framerate-dependent (halflife issue [[#2876|https://github.com/ValveSoftware/halflife/issues/2876]])
+* Added null check to Bullsquid spit attack animation event to prevent crash if enemy pointer is cleared between animation start and animation event occurrence (halflife issue [#2834](https://github.com/ValveSoftware/halflife/issues/2834))
+* Made Scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [#2982](https://github.com/ValveSoftware/halflife/issues/2982)) (Thanks NongBenz)
+* Fixed Human Grunt shotgun damage not using correct skill values (halflife issue [#3046](https://github.com/ValveSoftware/halflife/issues/3046))
+* Fixed Gargantua stomp attack being framerate-dependent (halflife issue [#2876](https://github.com/ValveSoftware/halflife/issues/2876))
 * Fixed Snark movetype being changed unconditionally (halflife issue [#3175](https://github.com/ValveSoftware/halflife/issues/3175))
 * Fixed Human Grunt checking enemy incorrectly in CheckMeleeAttack1 (halflife issue [#3176](https://github.com/ValveSoftware/halflife/issues/3176))
 * Fixed Hornets crashing the game if they hit you after a level transition (halflife issue [#1598](https://github.com/ValveSoftware/halflife/pull/1598))
@@ -134,16 +134,16 @@ TODO: add beta 010 changes when it has released.
 
 ## User Interface
 
-* Ensured flashlight sprites have enough space between them and death notice text (halflife issue [[#1047|https://github.com/ValveSoftware/halflife/issues/1047]])
-* Reset flashlight HUD status on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
-* Fixed ammo HUD drawing last weapon ammo if player has all weapons stripped (halflife issue [[#3063|https://github.com/ValveSoftware/halflife/issues/3063]])
-* Fixed train HUD not restoring (halflife issue [[#3064|https://github.com/ValveSoftware/halflife/issues/3064]])
-* Fixed crosshair remaining present when starting new game (halflife issue [[#692|https://github.com/ValveSoftware/halflife/issues/692]])
+* Ensured flashlight sprites have enough space between them and death notice text (halflife issue [#1047](https://github.com/ValveSoftware/halflife/issues/1047))
+* Reset flashlight HUD status on save game load (halflife issue [#388](https://github.com/ValveSoftware/halflife/issues/388))
+* Fixed ammo HUD drawing last weapon ammo if player has all weapons stripped (halflife issue [#3063](https://github.com/ValveSoftware/halflife/issues/3063))
+* Fixed train HUD not restoring (halflife issue [#3064](https://github.com/ValveSoftware/halflife/issues/3064))
+* Fixed crosshair remaining present when starting new game (halflife issue [#692](https://github.com/ValveSoftware/halflife/issues/692))
 * Use RGB_YELLOWISH for health vertical bar & TFC concussion effect (was previously hardcoded to the same color)
-* Increased size of Health message to 2 to allow sending of signed short values (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
-* Increased number of digits allowed in health value to 5 (halflife issue [[#2149|https://github.com/ValveSoftware/halflife/issues/2149]])
-* Fixed flashlight icon not restoring properly on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
-* Fixed saytext message handling potentially causing buffer overflow (halflife issue [[#3095|https://github.com/ValveSoftware/halflife/issues/3095]])
+* Increased size of Health message to 2 to allow sending of signed short values (halflife issue [#2149](https://github.com/ValveSoftware/halflife/issues/2149))
+* Increased number of digits allowed in health value to 5 (halflife issue [#2149](https://github.com/ValveSoftware/halflife/issues/2149))
+* Fixed flashlight icon not restoring properly on save game load (halflife issue [#388](https://github.com/ValveSoftware/halflife/issues/388))
+* Fixed saytext message handling potentially causing buffer overflow (halflife issue [#3095](https://github.com/ValveSoftware/halflife/issues/3095))
 * Print the "SayText" messages instantly in the console (halflife issue [#1440](https://github.com/ValveSoftware/halflife/issues/1440))
 * Fixed command menu text not being localized (halflife issue [#2387](https://github.com/ValveSoftware/halflife/issues/2387))
 * Fixed localization function cutting off text (halflife issue [#2608](https://github.com/ValveSoftware/halflife/issues/2608))
@@ -154,33 +154,33 @@ TODO: add beta 010 changes when it has released.
 
 ## Other
 
-* Fixed m_rawinput 1 getting mouse stuck in box (halflife issue [[#1377|https://github.com/ValveSoftware/halflife/issues/1377]])
+* Fixed m_rawinput 1 getting mouse stuck in box (halflife issue [#1377](https://github.com/ValveSoftware/halflife/issues/1377))
 * Fixed m_rawinput changes not taking effect if a new map has started and less time has passed than on any previous map or if weapon prediction is disabled (halflife issue [#3255](https://github.com/ValveSoftware/halflife/issues/3255))
-* Stop controlling func_tank on disconnect (prevents crashes) (halflife issue [[#2594|https://github.com/ValveSoftware/halflife/issues/2594]])
-* The player view entity is now restored after loading a save game, which allows trigger_camera entities to work properly if you save while they're active (halflife issue [[#3031|https://github.com/ValveSoftware/halflife/issues/3031]])
-* Re-implemented view roll (halflife issue [[#1544|https://github.com/ValveSoftware/halflife/issues/1544]])
+* Stop controlling func_tank on disconnect (prevents crashes) (halflife issue [#2594](https://github.com/ValveSoftware/halflife/issues/2594))
+* The player view entity is now restored after loading a save game, which allows trigger_camera entities to work properly if you save while they're active (halflife issue [#3031](https://github.com/ValveSoftware/halflife/issues/3031))
+* Re-implemented view roll (halflife issue [#1544](https://github.com/ValveSoftware/halflife/issues/1544))
     * Cvars `cl_rollangle` (maximum roll angle) and `cl_rollspeed` (roll speed) control this feature, and can be changed in the Multiplayer Advanced dialog
 * Added new engine functions added in the latest engine updates
 * Refactored user messages globals to remove duplicate forward declarations
-* Made cheat protected commands `give`, `fov` and `impulse` check the value of `sv_cheats` on demand instead of caching the value, enabling the use of these cheats without having to restart the map (halflife issue [[#2511|https://github.com/ValveSoftware/halflife/issues/2511]])
+* Made cheat protected commands `give`, `fov` and `impulse` check the value of `sv_cheats` on demand instead of caching the value, enabling the use of these cheats without having to restart the map (halflife issue [#2511](https://github.com/ValveSoftware/halflife/issues/2511))
 * Added the option to change the default field of view to the Multiplayer Advanced dialog
-* Updated delta.lst to use latest one from vanilla Half-Life (includes spectator variables) (halflife issue [[#3062|https://github.com/ValveSoftware/halflife/issues/3062]])
-* Use correct number of bits for iuser2 to ensure spectating player with index 32 works correctly (halflife issue [[#826|https://github.com/ValveSoftware/halflife/issues/826]])
-* Fixed sprite attachment bug causing sprites to appear in seemingly random locations (halflife issue [[#3058|https://github.com/ValveSoftware/halflife/issues/3058]])
-* Made default_fov cvar archived (halflife issue [[#2237|https://github.com/ValveSoftware/halflife/issues/2237]])
-* Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [[#3056|https://github.com/ValveSoftware/halflife/issues/3056]])
-* Fixed trigger_camera rotation speed being framerate-dependent (halflife issue [[#2924|https://github.com/ValveSoftware/halflife/issues/2924]])
-* Set current time to time specified in save game data when saving & restoring entities (halflife issue [[#3065|https://github.com/ValveSoftware/halflife/issues/3065]])
-* Fixed local player model using wrong pitch angles when seen through another entity (halflife issue [[#3075|https://github.com/ValveSoftware/halflife/issues/3075]])
-* Fixed buttons not sparking in multiplayer (halflife issue [[#1681|https://github.com/ValveSoftware/halflife/issues/1681]])
-* Fixed func_plat trigger accessing freed memory if platform is removed (halflife issue [[#1725|https://github.com/ValveSoftware/halflife/issues/1725]])
-* Fixed GetHullBounds & HUD_GetHullBounds using wrong syntax to copy vectors (halflife issue [[#1703|https://github.com/ValveSoftware/halflife/issues/1703]])
-* Fixed CreateBaseline using player bounds parameters incorrectly (halflife issue [[#3078|https://github.com/ValveSoftware/halflife/issues/3078]])
-* Fixed camera.h include guard (halflife issue [[#3035|https://github.com/ValveSoftware/halflife/pull/3035]])
+* Updated delta.lst to use latest one from vanilla Half-Life (includes spectator variables) (halflife issue [#3062](https://github.com/ValveSoftware/halflife/issues/3062))
+* Use correct number of bits for iuser2 to ensure spectating player with index 32 works correctly (halflife issue [#826](https://github.com/ValveSoftware/halflife/issues/826))
+* Fixed sprite attachment bug causing sprites to appear in seemingly random locations (halflife issue [#3058](https://github.com/ValveSoftware/halflife/issues/3058))
+* Made default_fov cvar archived (halflife issue [#2237](https://github.com/ValveSoftware/halflife/issues/2237))
+* Ensure CBaseEntity::Instance(entvars_t*) does not cause crashes when given null pointer (halflife issue [#3056](https://github.com/ValveSoftware/halflife/issues/3056))
+* Fixed trigger_camera rotation speed being framerate-dependent (halflife issue [#2924](https://github.com/ValveSoftware/halflife/issues/2924))
+* Set current time to time specified in save game data when saving & restoring entities (halflife issue [#3065](https://github.com/ValveSoftware/halflife/issues/3065))
+* Fixed local player model using wrong pitch angles when seen through another entity (halflife issue [#3075](https://github.com/ValveSoftware/halflife/issues/3075))
+* Fixed buttons not sparking in multiplayer (halflife issue [#1681](https://github.com/ValveSoftware/halflife/issues/1681))
+* Fixed func_plat trigger accessing freed memory if platform is removed (halflife issue [#1725](https://github.com/ValveSoftware/halflife/issues/1725))
+* Fixed GetHullBounds & HUD_GetHullBounds using wrong syntax to copy vectors (halflife issue [#1703](https://github.com/ValveSoftware/halflife/issues/1703))
+* Fixed CreateBaseline using player bounds parameters incorrectly (halflife issue [#3078](https://github.com/ValveSoftware/halflife/issues/3078))
+* Fixed camera.h include guard (halflife issue [#3035](https://github.com/ValveSoftware/halflife/pull/3035))
 * Added new variables to player_info_t struct (Thanks ArroganceJustified)
 * Fixed func_breakable keyvalue "explosion" not working (#24) (Thanks ArroganceJustified)
-* Fixed memory leak in VGUI1 image loading code (halflife issue [[#3101|https://github.com/ValveSoftware/halflife/issues/3101]])
-* Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [[#3110|https://github.com/ValveSoftware/halflife/issues/3110]])
+* Fixed memory leak in VGUI1 image loading code (halflife issue [#3101](https://github.com/ValveSoftware/halflife/issues/3101))
+* Fixed underwater breathing sounds playing when standing in shallow water (halflife issue [#3110](https://github.com/ValveSoftware/halflife/issues/3110))
 * Fixed camera not being consistently centered when raw mouse input is enabled (Thanks IntriguingTiles) [#32](https://github.com/SamVanheer/halflife-updated/pull/32)
 * Added new cvar flags added by recent engine updates [#46](https://github.com/SamVanheer/halflife-updated/issues/46)
 * Added new cvar flags for command filtering [#121](https://github.com/SamVanheer/halflife-updated/issues/121) (Thanks a1batross and vasiavasiavasia95)
@@ -331,5 +331,5 @@ TODO: add beta 010 changes when it has released.
 ## Game installation
 
 * Added `delta.lst` and the `resource` directory to the game installation
-* Fixed HD Revolver model not playing the reload sound (halflife issue [[2351|https://github.com/ValveSoftware/halflife/issues/2351]])
+* Fixed HD Revolver model not playing the reload sound (halflife issue [2351](https://github.com/ValveSoftware/halflife/issues/2351))
 * Rewrote the installation and packing scripts to use C#
