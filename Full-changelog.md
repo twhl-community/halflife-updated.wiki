@@ -49,7 +49,7 @@ TODO: add beta 010 changes when it has released.
 * Fixed Glock fire on empty sequence not playing [#70](https://github.com/SamVanheer/halflife-updated/pull/70) (Thanks malortie)
 
 ### Python (357)
-* Fixed Python glitching animation when holding primary attack with empty magazine (halflife issue [3028](https://github.com/ValveSoftware/halflife/issues/3028))
+* Fixed Python glitching animation when holding primary attack with empty magazine (halflife issue [#3028](https://github.com/ValveSoftware/halflife/issues/3028))
 * Fixed Python having wrong body sometimes when weapon prediction is enabled
 * Fixed Python repeatedly playing dry fire sound (halflife issue [#617](https://github.com/ValveSoftware/halflife/issues/617))
 * Removed m_fInZoom from Python to ensure zoom state restores correctly (halflife issue [#3045](https://github.com/ValveSoftware/halflife/issues/3045))
@@ -331,5 +331,5 @@ TODO: add beta 010 changes when it has released.
 ## Game installation
 
 * Added `delta.lst` and the `resource` directory to the game installation
-* Fixed HD Revolver model not playing the reload sound (halflife issue [2351](https://github.com/ValveSoftware/halflife/issues/2351))
+* Fixed HD Revolver model not playing the reload sound (halflife issue [#2351](https://github.com/ValveSoftware/halflife/issues/2351))
 * Rewrote the installation and packing scripts to use C#
