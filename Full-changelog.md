@@ -113,11 +113,15 @@ TODO: add beta 010 changes when it has released.
 
 ## NPCs
 
+### General
+
 * Use fps-independent frametime for NPC pitch & yaw adjustments (halflife issue [[#2458|https://github.com/ValveSoftware/halflife/issues/2458]])
 * Fixed monsters being resurrected if triggered while dying (halflife issue [[#3061|https://github.com/ValveSoftware/halflife/issues/3061]])
 * Made IsFacing non-static so it can be used in other source files
 * Fixed incorrect check for monster gag spawnflag (halflife issue [[#3076|https://github.com/ValveSoftware/halflife/issues/3076]])
 * Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
+
+### Specific NPCs
 
 * Added null check to Bullsquid spit attack animation event to prevent crash if enemy pointer is cleared between animation start and animation event occurrence (halflife issue [[#2834|https://github.com/ValveSoftware/halflife/issues/2834]])
 * Made Scientists aware of carcasses, meat and garbage so they can comment on it (halflife issue [[#2982|https://github.com/ValveSoftware/halflife/issues/2982]]) (Thanks NongBenz)
@@ -128,7 +132,7 @@ TODO: add beta 010 changes when it has released.
 * Fixed Hornets crashing the game if they hit you after a level transition (halflife issue [#1598](https://github.com/ValveSoftware/halflife/pull/1598))
 * Fixed Osprey not interpolating (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Hezus)
 
-### User Interface
+## User Interface
 
 * Ensured flashlight sprites have enough space between them and death notice text (halflife issue [[#1047|https://github.com/ValveSoftware/halflife/issues/1047]])
 * Reset flashlight HUD status on save game load (halflife issue [[#388|https://github.com/ValveSoftware/halflife/issues/388]])
