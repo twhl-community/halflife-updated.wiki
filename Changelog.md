@@ -13,6 +13,7 @@ Note: this beta has not been released yet.
 * Pass director stufftext commands to filtered client command function (halflife issue [#1497](https://github.com/ValveSoftware/halflife/issues/1497))
 * Fixed RPG sometimes getting stuck unable to reload (halflife issue [#3264](https://github.com/ValveSoftware/halflife/issues/3264)) (Thanks Ronin4862)
 * Fixed monster_tentacle not interpolating (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Anton)
+* Fixed node graphs being loaded from search paths other than GAME path [#145](https://github.com/SamVanheer/halflife-updated/issues/145)
 
 ### Project changes
 
