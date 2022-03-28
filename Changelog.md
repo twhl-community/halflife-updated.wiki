@@ -14,6 +14,7 @@ Note: this beta has not been released yet.
 * Fixed RPG sometimes getting stuck unable to reload (halflife issue [#3264](https://github.com/ValveSoftware/halflife/issues/3264)) (Thanks Ronin4862)
 * Fixed monster_tentacle not interpolating (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Anton)
 * Fixed node graphs being loaded from search paths other than GAME path [#145](https://github.com/SamVanheer/halflife-updated/issues/145)
+* Fixed momentary_door restarting movement sound repeatedly when moving back to starting position (halflife issue [#3265](https://github.com/ValveSoftware/halflife/issues/3265))
 
 ### Project changes
 
