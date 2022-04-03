@@ -336,6 +336,13 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Enabled multiprocessor compilation for Windows builds [#39](https://github.com/SamVanheer/halflife-updated/issues/39)
 * Changed default toolset to non-XP compatible one and set Windows SDK version to Windows 10 [#44](https://github.com/SamVanheer/halflife-updated/issues/44)
 * Set C++ standard to 17 [#85](https://github.com/SamVanheer/halflife-updated/issues/85)
+* Fixed symlinks to Linux and MacOS builds of SDL2 [#137](https://github.com/SamVanheer/halflife-updated/pull/137) (Thanks MegaBrutal)
+* Deleted Makefiles and libraries for MacOS X (Half-Life 1 is 32 bit, no longer supported by MacOS) [#141](https://github.com/SamVanheer/halflife-updated/pull/141) (Thanks fel1x-developer)
+* Upgraded tool projects to use Visual Studio 2019, fixed as many warnings as possible, all tools aside from smdlexp compile, all tools compiled as C++, most tools work as intended [#138](https://github.com/SamVanheer/halflife-updated/issues/138) (Thanks fel1x-developer for helping with this work)
+    * Fixed missing archtypes.h header include [#136](https://github.com/SamVanheer/halflife-updated/issues/136)
+    * Updated readme.txt for latest methods installing MFC, smdlexp and SDL2 [#140](https://github.com/SamVanheer/halflife-updated/pull/140) (Thanks fel1x-developer)
+    * Removed obsolete VS6 & makefile project files from tools code [#142](https://github.com/SamVanheer/halflife-updated/issues/142)
+    * Removed bsplib.h & bsplib.cpp (redundant) [#143](https://github.com/SamVanheer/halflife-updated/issues/143)
 
 ## Game installation
 
