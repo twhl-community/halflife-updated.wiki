@@ -1,3 +1,11 @@
+## Changes in V1.0.0 Beta 011
+
+Note: this beta has not been released yet.
+
+### Bug fixes
+
+* Fixed node graphs being loaded from search paths other than GAMECONFIG path [#145](https://github.com/SamVanheer/halflife-updated/issues/145) (properly this time)
+
 ## Changes in V1.0.0 Beta 010
 
 ### Bug fixes
