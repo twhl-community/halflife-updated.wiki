@@ -1,0 +1,1 @@
+This page has been moved to [Home](https://github.com/SamVanheer/halflife-updated/wiki)
