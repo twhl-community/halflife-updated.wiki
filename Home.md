@@ -10,6 +10,20 @@ The goal of the Updated repositories is to allow modders to make mods based on t
 
 Only the latest Steam version of Half-Life is supported. For the Opposing Force and Blue Shift repositories you will need to own the games and have them installed to use their assets.
 
+## Changelogs
+
+Changelogs can be found here:
+* Half-Life Updated [Development changelog](https://github.com/SamVanheer/halflife-updated/wiki/Changelog) | [Full changelog](https://github.com/SamVanheer/halflife-updated/wiki/Full-changelog)
+* Half-Life: Opposing Force Updated [Development changelog](https://github.com/SamVanheer/halflife-op4-updated/wiki/Changelog) | [Full changelog](https://github.com/SamVanheer/halflife-op4-updated/wiki/Full-changelog)
+* Half-Life: Blue Shift Updated [Development changelog](https://github.com/SamVanheer/halflife-bs-updated/wiki/Changelog) | [Full changelog](https://github.com/SamVanheer/halflife-bs-updated/wiki/Full-changelog)
+
+## Releases
+
+Beta and full releases can be found here:
+* [Half-Life Updated](https://github.com/SamVanheer/halflife-updated/releases)
+* [Half-Life: Opposing Force Updated](https://github.com/SamVanheer/halflife-op4-updated/releases)
+* [Half-Life: Blue Shift Updated](https://github.com/SamVanheer/halflife-bs-updated/releases)
+
 ## What isn't supported
 
 Backwards compatibility with WON and older versions of Steam Half-Life is not supported. Xash isn't supported, but may work. You cannot use Updated clients to play on vanilla servers, you also cannot use vanilla clients to play on Updated servers.
