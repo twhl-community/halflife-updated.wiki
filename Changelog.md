@@ -7,6 +7,7 @@ Note: this beta has not been released yet.
 * Fixed node graphs being loaded from search paths other than GAMECONFIG path [#145](https://github.com/SamVanheer/halflife-updated/issues/145) (properly this time)
 * Fixed node graphs being loaded with a null byte appended [#146](https://github.com/SamVanheer/halflife-updated/issues/146)
 * Fixed "fullupdate" call making a HUD disappear [#147](https://github.com/SamVanheer/halflife-updated/issues/147) (Thanks SmileyAG)
+* Fixed STL Algorithm Header Errors When Included with Platform.h [#148](https://github.com/SamVanheer/halflife-updated/pull/148) (Thanks edgarbarney)
 
 ## Changes in V1.0.0 Beta 010
 
