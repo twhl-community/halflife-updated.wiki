@@ -250,7 +250,7 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Removed duplicate SND_CHANGE_PITCH constant
 * Moved ARRAYSIZE definition to Platform.h
 * Moved duplicated weapons code into weapons_shared.cpp
-* Moved clamp macro to Platform.h
+* Replaced clamp macro with std::clamp
 * Moved FNullEnt(CBaseEntity*) to cbase.h
 * Removed duplicate function declarations in player.cpp
 * Added common & engine headers to projects
