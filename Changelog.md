@@ -1,3 +1,11 @@
+## Changes in V1.0.0 Beta 012
+
+Note: this beta has not been released yet.
+
+### Bug fixes
+
+* Fixed func_button "Sparks" spawnflag using wrong origin (halflife issue [#3269](https://github.com/ValveSoftware/halflife/issues/3269))
+
 ## Changes in V1.0.0 Beta 011
 
 ### Bug fixes
