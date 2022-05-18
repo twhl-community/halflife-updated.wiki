@@ -4,7 +4,7 @@ Note: this beta has not been released yet.
 
 ### Bug fixes
 
-* Fixed func_button "Sparks" spawnflag using wrong origin (halflife issue [#3269](https://github.com/ValveSoftware/halflife/issues/3269))
+* Fixed func_button "Sparks" spawnflag using wrong origin (halflife issue [#3269](https://github.com/ValveSoftware/halflife/issues/3269)) (Thanks Descen)
 
 ## Changes in V1.0.0 Beta 011
 
