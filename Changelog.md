@@ -9,6 +9,7 @@ Note: this beta has not been released yet.
 * Fixed second case of incorrect timebase for button sparks (halflife issue [#1681](https://github.com/ValveSoftware/halflife/issues/1681))
 * Fixed env_spark transitioning to other maps when it shouldn't (halflife issue [#3280](https://github.com/ValveSoftware/halflife/issues/3280)) (Thanks Ronin4862)
 * Fixed ServerActivate checking for player entities incorrectly (halflife [#3282](https://github.com/ValveSoftware/halflife/issues/3282)) (Thanks vasiavasiavasia95)
+* Fixed PM_TraceModel possibly returning uninitialized trace (halflife [#3283](https://github.com/ValveSoftware/halflife/issues/3283)) (Thanks [a1batross](https://github.com/a1batross))
 
 ## Changes in V1.0.0 Beta 011
 
