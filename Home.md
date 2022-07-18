@@ -14,6 +14,8 @@ Each repository provides project files compatible with Visual Studio 2019, as we
 
 The goal of the Updated repositories is to allow modders to make mods based on these games, while providing bug fixes that could be applied to the official games as well. A mod installation is also provided for each repository to allow players to play these games with all bug fixes applied.
 
+This mod installation includes files that are required when making a mod based on these SDKs.
+
 ## Requirements
 
 Only the latest Steam version of Half-Life is supported. For the Opposing Force and Blue Shift repositories you will need to own the games and have them installed to use their assets.
