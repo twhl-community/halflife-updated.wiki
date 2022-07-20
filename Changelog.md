@@ -15,6 +15,7 @@ Note: this beta has not been released yet.
 * Reset server's client FOV value so loading save games restores FOV correctly with weapon prediction disabled (halflife issue [#3044](https://github.com/ValveSoftware/halflife/issues/3044)) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Commented out fix for [#131](https://github.com/SamVanheer/halflife-updated/issues/131) to allow players to keep weapons and be given empty exhaustible weapons
 * Fixed players not being given exhaustible weapons when they get the ammo for them [#153](https://github.com/SamVanheer/halflife-updated/issues/153) (Thanks [Ronin4862](https://github.com/Ronin4862))
+* Fixed weapon deploy animations caused by lastinv command not working properly [#154](https://github.com/SamVanheer/halflife-updated/issues/154) (Thanks jay!)
 
 ## Changes in V1.0.0 Beta 011
 
