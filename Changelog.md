@@ -12,6 +12,7 @@ Note: this beta has not been released yet.
 * Fixed PM_TraceModel possibly returning uninitialized trace (halflife [#3283](https://github.com/ValveSoftware/halflife/issues/3283)) (Thanks [a1batross](https://github.com/a1batross))
 * Print error message if trigger_changelevel points to itself
 * Fixed ichthyosaur restarting death sequence on save game load [#152](https://github.com/SamVanheer/halflife-updated/issues/152) (Thanks [Ronin4862](https://github.com/Ronin4862))
+* Reset server's client FOV value so loading save games restores FOV correctly with weapon prediction disabled (halflife issue [#3044](https://github.com/ValveSoftware/halflife/issues/3044)) (Thanks [Ronin4862](https://github.com/Ronin4862))
 
 ## Changes in V1.0.0 Beta 011
 
