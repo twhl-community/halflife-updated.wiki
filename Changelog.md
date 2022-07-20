@@ -13,6 +13,8 @@ Note: this beta has not been released yet.
 * Print error message if trigger_changelevel points to itself
 * Fixed ichthyosaur restarting death sequence on save game load [#152](https://github.com/SamVanheer/halflife-updated/issues/152) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Reset server's client FOV value so loading save games restores FOV correctly with weapon prediction disabled (halflife issue [#3044](https://github.com/ValveSoftware/halflife/issues/3044)) (Thanks [Ronin4862](https://github.com/Ronin4862))
+* Commented out fix for [#131](https://github.com/SamVanheer/halflife-updated/issues/131) to allow players to keep weapons and be given empty exhaustible weapons
+* Fixed players not being given exhaustible weapons when they get the ammo for them [#153](https://github.com/SamVanheer/halflife-updated/issues/153) (Thanks [Ronin4862](https://github.com/Ronin4862))
 
 ## Changes in V1.0.0 Beta 011
 
