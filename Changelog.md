@@ -16,6 +16,8 @@ Note: this beta has not been released yet.
 * Commented out fix for [#131](https://github.com/SamVanheer/halflife-updated/issues/131) to allow players to keep weapons and be given empty exhaustible weapons
 * Fixed players not being given exhaustible weapons when they get the ammo for them [#153](https://github.com/SamVanheer/halflife-updated/issues/153) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Fixed weapon deploy animations caused by lastinv command not working properly [#154](https://github.com/SamVanheer/halflife-updated/issues/154) (Thanks jay!)
+* Fixed alien controllers facing in non-combat state [#155](https://github.com/SamVanheer/halflife-updated/pull/155) (Thanks [FreeSlave](https://github.com/FreeSlave))
+* Fixed scientist voice pitch [#156](https://github.com/SamVanheer/halflife-updated/pull/156) (Thanks [FreeSlave](https://github.com/FreeSlave))
 
 ## Changes in V1.0.0 Beta 011
 
