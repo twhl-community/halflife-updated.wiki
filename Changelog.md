@@ -18,6 +18,7 @@ Note: this beta has not been released yet.
 * Fixed weapon deploy animations caused by lastinv command not working properly [#154](https://github.com/SamVanheer/halflife-updated/issues/154) (Thanks jay!)
 * Fixed alien controllers facing in non-combat state [#155](https://github.com/SamVanheer/halflife-updated/pull/155) (Thanks [FreeSlave](https://github.com/FreeSlave))
 * Fixed scientist voice pitch [#156](https://github.com/SamVanheer/halflife-updated/pull/156) (Thanks [FreeSlave](https://github.com/FreeSlave))
+* Cleaned up weapons code a bit (Note: some code has been moved which could break mods, make sure to double check these changes in your mod if you merge them in) [#157](https://github.com/SamVanheer/halflife-updated/issues/157)
 
 ## Changes in V1.0.0 Beta 011
 
