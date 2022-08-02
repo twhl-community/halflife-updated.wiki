@@ -22,6 +22,7 @@ Note: this beta has not been released yet.
 * Fixed tripmine body value being influenced by events from other weapons during deploy [#158](https://github.com/SamVanheer/halflife-updated/issues/158) (Thanks [FreeSlave](https://github.com/FreeSlave))
 * Fixed incorrect body values being passed into EV_WeaponAnimation [#159](https://github.com/SamVanheer/halflife-updated/issues/159) (Thanks [FreeSlave](https://github.com/FreeSlave))
 * Fixed autoswitch from tripmine to RPG causing wrong animation to play when weapon prediction is off [#160](https://github.com/SamVanheer/halflife-updated/issues/160)
+* Update smdlexp to use 3DS Max 2023 SDK [#149](https://github.com/SamVanheer/halflife-updated/pull/149)
 
 ## Changes in V1.0.0 Beta 011
 
