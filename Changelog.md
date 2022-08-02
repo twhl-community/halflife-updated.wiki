@@ -19,6 +19,7 @@ Note: this beta has not been released yet.
 * Fixed alien controllers facing in non-combat state [#155](https://github.com/SamVanheer/halflife-updated/pull/155) (Thanks [FreeSlave](https://github.com/FreeSlave))
 * Fixed scientist voice pitch [#156](https://github.com/SamVanheer/halflife-updated/pull/156) (Thanks [FreeSlave](https://github.com/FreeSlave))
 * Cleaned up weapons code a bit (Note: some code has been moved which could break mods, make sure to double check these changes in your mod if you merge them in) [#157](https://github.com/SamVanheer/halflife-updated/issues/157)
+* Fixed tripmine body value being influenced by events from other weapons during deploy [#158](https://github.com/SamVanheer/halflife-updated/issues/158) (Thanks [FreeSlave](https://github.com/FreeSlave))
 
 ## Changes in V1.0.0 Beta 011
 
