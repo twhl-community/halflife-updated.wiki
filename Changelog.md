@@ -26,6 +26,7 @@ Note: this beta has not been released yet.
     * Updated to fix configuration issues so both debug and release profiles compile and don't fail when trying to copy the library to the 3DS Max plugins directory
     * Added errors to stop compilation if the library is not built as 64 bit or if it does not use the Unicode character set (required for 3DS Max 2023 plugins)
     * Note: plugin has not been tested. Use this plugin instead: https://knockout.chat/thread/806/1
+* Added keyvalue `allow_item_dropping` to control whether NPCs can drop items (Opposing Force Updated [#72](https://github.com/SamVanheer/halflife-op4-updated/issues/72))
 
 ## Changes in V1.0.0 Beta 011
 
