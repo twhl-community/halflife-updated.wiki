@@ -27,6 +27,8 @@ Note: this beta has not been released yet.
     * Added errors to stop compilation if the library is not built as 64 bit or if it does not use the Unicode character set (required for 3DS Max 2023 plugins)
     * Note: plugin has not been tested. Use this plugin instead: https://knockout.chat/thread/806/1
 * Added keyvalue `allow_item_dropping` to control whether NPCs can drop items (Opposing Force Updated [#72](https://github.com/SamVanheer/halflife-op4-updated/issues/72))
+* Refactored env_sound code to use correct data type for room type, don't use goto to control think rate
+* Always send room_type changes to client, set room_type to 0 by default, reset room_type to 0 on map change, save room_type and restore it when loading same map (halflife issues [#1144](https://github.com/ValveSoftware/halflife/issues/1144) and [#2936](https://github.com/ValveSoftware/halflife/issues/2936))
 
 ## Changes in V1.0.0 Beta 011
 
