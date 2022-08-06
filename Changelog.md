@@ -30,6 +30,7 @@ Note: this beta has not been released yet.
 * Refactored env_sound code to use correct data type for room type, don't use goto to control think rate
 * Always send room_type changes to client, set room_type to 0 by default, reset room_type to 0 on map change, save room_type and restore it when loading same map (halflife issues [#1144](https://github.com/ValveSoftware/halflife/issues/1144) and [#2936](https://github.com/ValveSoftware/halflife/issues/2936))
 * Fixed weapon deploy animations on fast switching with user binds [#161](https://github.com/SamVanheer/halflife-updated/pull/161) (Thanks [FreeSlave](https://github.com/FreeSlave))
+* Added fixes from Marphy Black's [Half-Life Fact Fixes](https://github.com/Revenant100/halflife-FactFilesFixes) (Thanks Marphy Black)
 
 ### Project changes
 
