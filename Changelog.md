@@ -2,13 +2,16 @@
 
 > **Note**: this beta has not been released yet.
 
-### Git repository changes
+### Project changes
 
-* Added Github Actions CI configuration file based on Half-Life Unified SDK's version (Thanks to [JoelTroch](https://github.com/JoelTroch) for providing the original file and providing the basis for this file)
 * Cleaned up the Linux makefiles to remove obsolete logic and simplify the compilation process
 * Removed use of obsolete register keyword (caused compiler errors when using Clang++)
 * Added support for overriding the compiler used when using the Linux makefiles
 * Fixed the Linux makefiles not working when using Clang++ due to missing `-mno-sse` compiler flag
+
+### Git repository changes
+
+* Added Github Actions CI configuration file based on Half-Life Unified SDK's version (Thanks to [JoelTroch](https://github.com/JoelTroch) for providing the original file and providing the basis for this file)
 
 ## Changes in V1.0.0 Beta 012
 
