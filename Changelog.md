@@ -1,3 +1,11 @@
+## Changes in V1.0.0 Beta 013
+
+> Note: this beta has not been released yet.
+
+# Git repository changes
+
+* Added Github Actions CI configuration file
+
 ## Changes in V1.0.0 Beta 012
 
 ### Bug fixes
