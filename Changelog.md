@@ -4,7 +4,7 @@
 
 ### Git repository changes
 
-* Added Github Actions CI configuration file based on Half-Life Unified SDK's version (Thanks to [JoelTroch](https://github.com/JoelTroch) for providing the original file)
+* Added Github Actions CI configuration file based on Half-Life Unified SDK's version (Thanks to [JoelTroch](https://github.com/JoelTroch) for providing the original file and providing the basis for this file)
 
 ## Changes in V1.0.0 Beta 012
 
