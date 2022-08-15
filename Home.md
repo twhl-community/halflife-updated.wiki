@@ -16,9 +16,22 @@ The goal of the Updated repositories is to allow modders to make mods based on t
 
 This mod installation includes files that are required when making a mod based on these SDKs.
 
-## Requirements
+## Requirements to run mods built with this SDK
 
 Only the latest Steam version of Half-Life is supported. For the Opposing Force and Blue Shift repositories you will need to own the games and have them installed to use their assets.
+
+## Requirements to build mods with this SDK
+
+### Windows
+
+* Visual Studio 2019 or newer
+
+### Linux
+
+* GCC 9 or newer
+* Packages:
+    * `g++-multilib`
+    * `libgl1-mesa-dev` (or an equivalent package that provides the OpenGL headers)
 
 ## Installation instructions
 
