@@ -10,6 +10,7 @@
 * Fixed the Linux makefiles not working when using Clang++ due to missing `-mno-sse` compiler flag
 * Fixed Room DSP effects not always activating [#164](https://github.com/SamVanheer/halflife-updated/issues/164) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Try to unstuck player after level transition if stuck in the world [#165](https://github.com/SamVanheer/halflife-updated/issues/165) (Thanks [Ronin4862](https://github.com/Ronin4862))
+* Fixed MP5 not creating bullet decals half the time [#163](https://github.com/SamVanheer/halflife-updated/issues/163) (Thanks [Ronin4862](https://github.com/Ronin4862))
 
 ### Git repository changes
 
