@@ -9,7 +9,7 @@
 * Added support for overriding the compiler used when using the Linux makefiles
 * Fixed the Linux makefiles not working when using Clang++ due to missing `-mno-sse` compiler flag
 * Fixed Room DSP effects not always activating [#164](https://github.com/SamVanheer/halflife-updated/issues/164) (Thanks [Ronin4862](https://github.com/Ronin4862))
-* Try to unstuck player after level transition if stuck in the world [#165](https://github.com/SamVanheer/halflife-updated/issues/165)
+* Try to unstuck player after level transition if stuck in the world [#165](https://github.com/SamVanheer/halflife-updated/issues/165) (https://github.com/Ronin4862))
 
 ### Git repository changes
 
