@@ -11,6 +11,7 @@
 * Fixed Room DSP effects not always activating [#164](https://github.com/SamVanheer/halflife-updated/issues/164) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Try to unstuck player after level transition if stuck in the world [#165](https://github.com/SamVanheer/halflife-updated/issues/165) (Thanks [Ronin4862](https://github.com/Ronin4862))
 * Fixed MP5 not creating bullet decals half the time (halflife issue [#383](https://github.com/ValveSoftware/halflife/issues/383) and Updated issue [#163](https://github.com/SamVanheer/halflife-updated/issues/163)) (Thanks [Ronin4862](https://github.com/Ronin4862) and [Matthaiks](https://github.com/Matthaiks))
+* Added game icons for program icon and Steam library icon
 
 ### Git repository changes
 
