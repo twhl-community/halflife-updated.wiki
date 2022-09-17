@@ -14,6 +14,7 @@
 * Removed use of obsolete register keyword (caused compiler errors when using Clang++)
 * Added support for overriding the compiler used when using the Linux makefiles
 * Fixed the Linux makefiles not working when using Clang++ due to missing `-mno-sse` compiler flag
+* Added particle man sources to the object list in Linux client Makefile [#168](https://github.com/SamVanheer/halflife-updated/pull/168) (Thanks [FreeSlave](https://github.com/FreeSlave))
 * Added game icons for program icon and Steam library icon
 * Use post build event to copy dlls instead of using output directory [#167](https://github.com/SamVanheer/halflife-updated/issues/167)
 
