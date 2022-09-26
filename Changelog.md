@@ -11,6 +11,7 @@
 * Fixed domain errors in func_tank (halflife issue [#3303](https://github.com/ValveSoftware/halflife/issues/3303)) (Thanks pat and [a1batross](https://github.com/a1batross))
 * Fixed crash while parsing command menu with unsupported custom button (halflife issue [#1730](https://github.com/ValveSoftware/halflife/issues/1730))
 * Fixed NPCs being able to speak scripted_sentences while dying [#171](https://github.com/SamVanheer/halflife-updated/issues/171)
+* Fixed tripmines blowing up after loading save game in c1a3d [#172](https://github.com/SamVanheer/halflife-updated/issues/172) (Thanks λλλλλλ)
 
 ### Project changes
 
