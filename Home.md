@@ -10,11 +10,17 @@
 
 ## Purpose
 
-Each repository provides project files compatible with Visual Studio 2019, as well as bug fixes. The Opposing Force and Blue Shift projects are reference implementations of their respective games. This means they provide the original features, implemented as they are in the original games, including the many cases of code duplication.
+Each repository provides project files compatible with Visual Studio 2019 and 2022, as well as bug fixes. The Opposing Force and Blue Shift projects are reference implementations of their respective games. This means they provide the original features, implemented as they are in the original games, including the many cases of code duplication.
 
 The goal of the Updated repositories is to allow modders to make mods based on these games, while providing bug fixes that could be applied to the official games as well. A mod installation is also provided for each repository to allow players to play these games with all bug fixes applied.
 
 This mod installation includes files that are required when making a mod based on these SDKs.
+
+The scope of the Updated projects is limited to bug fixes, feature requests to improve the game's code and fixing game-breaking bugs in the game assets (e.g. soft-locked trigger setups). Changes like graphical upgrades, physics engine changes and other engine changes are out of scope.
+
+If you need help setting up the SDK or developing a mod please ask on the [The Whole Half-Life website](https://twhl.info/) or on its [Discord server](https://discord.gg/jEw8EqD).
+
+See the The Whole Half-Life thread for status updates about these projects: https://twhl.info/thread/view/20055
 
 ## Requirements to run mods built with this SDK
 
@@ -33,7 +39,11 @@ Only the latest Steam version of Half-Life is supported. For the Opposing Force 
     * `g++-multilib`
     * `libgl1-mesa-dev` (or an equivalent package that provides the OpenGL headers)
 
-## Installation instructions
+## Setting up the source code
+
+The The Whole Half-Life tutorial on setting up the Half-Life SDK for C++ mod development explains how to set up the source code and how to configure the mod installation: https://twhl.info/wiki/page/Half-Life_Programming_-_Getting_Started
+
+## Mod installation instructions
 
 Go to [Installation instructions](https://github.com/SamVanheer/halflife-updated/wiki/Instructions)
 
@@ -48,6 +58,8 @@ These repositories have a limited scope and will not have major changes applied.
 ## CMake version
 
 A CMake version of this repository is available [[here|https://github.com/SamVanheer/halflife-updated-cmake]]. It allows you to create project files on Windows and Linux using CMake, and automatically sets up debugging settings on Windows to allow you to create mods that can be installed to a mod directory and launched from Visual Studio in a matter of minutes.
+
+This project will be deprecated once the Half-Life Unified SDK has been released.
 
 ## Future
 
