@@ -18,9 +18,9 @@ This mod installation includes files that are required when making a mod based o
 
 The **scope** of the Updated projects is **limited to bug fixes**, **feature requests to improve the game's code** and **fixing game-breaking bugs in the game assets** (e.g. soft-locked trigger setups). Changes like **graphical upgrades**, **physics engine changes** and other **engine changes** are **out of scope**.
 
-If you need help setting up the SDK or developing a mod please ask on the [The Whole Half-Life website](https://twhl.info/) or on its [Discord server](https://discord.gg/jEw8EqD).
+If you need help setting up the SDK or developing a mod please ask on the [TWHL website](https://twhl.info/) or on its [Discord server](https://discord.gg/jEw8EqD).
 
-See the The Whole Half-Life thread for status updates about these projects: https://twhl.info/thread/view/20055
+See the TWHL thread for status updates about these projects: https://twhl.info/thread/view/20055
 
 ## Requirements to run mods built with this SDK
 
@@ -41,7 +41,7 @@ Only the latest Steam version of Half-Life is supported. For the Opposing Force 
 
 ## Setting up the source code
 
-The The Whole Half-Life tutorial on setting up the Half-Life SDK for C++ mod development explains how to set up the source code and how to configure the mod installation: https://twhl.info/wiki/page/Half-Life_Programming_-_Getting_Started
+The TWHL tutorial on setting up the Half-Life SDK for C++ mod development explains how to set up the source code and how to configure the mod installation: https://twhl.info/wiki/page/Half-Life_Programming_-_Getting_Started
 
 ## Mod installation instructions
 
