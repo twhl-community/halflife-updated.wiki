@@ -20,6 +20,8 @@ The **scope** of the Updated projects is **limited to bug fixes**, **feature req
 
 If you need help setting up the SDK or developing a mod please ask on the [TWHL website](https://twhl.info/) or on its [Discord server](https://discord.gg/jEw8EqD).
 
+See the `#welcome` channel for more information about the Discord server. Please do not use the `#unified-sdk` for general help requests, there are channels for modding help.
+
 See the TWHL thread for status updates about these projects: https://twhl.info/thread/view/20055
 
 ## Requirements to run mods built with this SDK
