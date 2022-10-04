@@ -16,7 +16,7 @@ The goal of the Updated repositories is to allow modders to make mods based on t
 
 This mod installation includes files that are required when making a mod based on these SDKs.
 
-The scope of the Updated projects is limited to bug fixes, feature requests to improve the game's code and fixing game-breaking bugs in the game assets (e.g. soft-locked trigger setups). Changes like graphical upgrades, physics engine changes and other engine changes are out of scope.
+The **scope** of the Updated projects is **limited to bug fixes**, **feature requests to improve the game's code** and **fixing game-breaking bugs in the game assets** (e.g. soft-locked trigger setups). Changes like **graphical upgrades**, **physics engine changes** and other **engine changes** are **out of scope**.
 
 If you need help setting up the SDK or developing a mod please ask on the [The Whole Half-Life website](https://twhl.info/) or on its [Discord server](https://discord.gg/jEw8EqD).
 
