@@ -1,7 +1,5 @@
 ## Changes in V1.0.0 Beta 013
 
-> **Note**: this beta has not been released yet.
-
 ### Bug fixes
 
 * Fixed Room DSP effects not always activating [#164](https://github.com/SamVanheer/halflife-updated/issues/164) (Thanks [Ronin4862](https://github.com/Ronin4862))
