@@ -5,6 +5,7 @@
 ### Bug fixes
 
 * Correctly save and restore controller and blending variables [#175](https://github.com/SamVanheer/halflife-updated/issues/175) (Thanks vasiavasiavasia95)
+* Set activity before SetYawSpeed so it has the right activity [#176](https://github.com/SamVanheer/halflife-updated/issues/176) (Thanks [FreeSlave](https://github.com/FreeSlave) and vasiavasiavasia95)
 
 ## Changes in V1.0.0 Beta 013
 
