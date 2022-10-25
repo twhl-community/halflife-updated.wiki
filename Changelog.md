@@ -1,3 +1,11 @@
+## Changes in V1.0.0 Beta 014
+
+> **Note:** This beta has not been released yet.
+
+### Bug fixes
+
+* Correctly save and restore controller and blending variables [#175](https://github.com/SamVanheer/halflife-updated/issues/175)
+
 ## Changes in V1.0.0 Beta 013
 
 ### Bug fixes
