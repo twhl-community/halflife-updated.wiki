@@ -25,7 +25,6 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Use cached item info for client predicted reloads
 * Added missing tracerCount for EV_HLDM_FireBullets [#107](https://github.com/SamVanheer/halflife-updated/pull/107) (Thanks malortie)
 * Reserved enough entvars for all weapons + local player in client weapon prediction code [#97](https://github.com/SamVanheer/halflife-updated/issues/97)
-* Don't give player exhaustible weapon if it has no ammo left [#131](https://github.com/SamVanheer/halflife-updated/issues/131)
 * Applied Opposing Force weapon prediction timing fix to Half-Life (halflife issue [#3252](https://github.com/ValveSoftware/halflife/issues/3252))
 * Automatically switch away from exhaustible weapons that have no ammo left [#133](https://github.com/SamVanheer/halflife-updated/issues/133)
 * Fixed controlling a func_tank with empty weapon deploying invisible weapon when stopping control [#134](https://github.com/SamVanheer/halflife-updated/issues/134)
@@ -33,6 +32,13 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Fixed explosions going through walls in certain cases (halflife issue [#3244](https://github.com/ValveSoftware/halflife/issues/3244))
 * Allow weapons to network data as needed
 * Initialize frametime value so weapon prediction code can use it
+* Reset server's client FOV value so loading save games restores FOV correctly with weapon prediction disabled (halflife issue [#3044](https://github.com/ValveSoftware/halflife/issues/3044))
+* Fixed players not being given exhaustible weapons when they get the ammo for them [#153](https://github.com/SamVanheer/halflife-updated/issues/153)
+* Fixed weapon deploy animations caused by lastinv command not working properly [#154](https://github.com/SamVanheer/halflife-updated/issues/154)
+* Fixed weapon deploy animations on fast switching with user binds [#161](https://github.com/SamVanheer/halflife-updated/pull/161)
+* Cleaned up weapons code a bit [#157](https://github.com/SamVanheer/halflife-updated/issues/157)
+* Fixed incorrect body values being passed into EV_WeaponAnimation [#159](https://github.com/SamVanheer/halflife-updated/issues/159)
+* Fixed autoswitch from tripmine to RPG causing wrong animation to play when weapon prediction is off [#160](https://github.com/SamVanheer/halflife-updated/issues/160)
 
 ### Crowbar
 
@@ -55,6 +61,7 @@ Fixes for bugs introduced in beta builds are not included in this list.
 ### MP5
 * Fixed MP5 using wrong spread values for multiplayer and singleplayer (halflife issue [#2095](https://github.com/ValveSoftware/halflife/issues/2095))
 * Fixed MP5 autoswitching when primary ammo is depleted, even if player still has secondary ammo (halflife issue [#3001](https://github.com/ValveSoftware/halflife/issues/3001))
+* Fixed MP5 not creating bullet decals half the time (halflife issue [#383](https://github.com/ValveSoftware/halflife/issues/383) and Updated issue [#163](https://github.com/SamVanheer/halflife-updated/issues/163))
 
 ### Shotgun
 
@@ -106,6 +113,7 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Fixed Tripmine viewmodel having wrong body on first pickup when weapon prediction is enabled [#129](https://github.com/SamVanheer/halflife-updated/issues/129)
 * Fixed Tripmine beams not using correctly start position sometimes (halflife issue [#1670](https://github.com/ValveSoftware/halflife/issues/1670)) (Thanks vasiavasiavasia95)
 * Fixed Tripmine laser beam duplicating after going back and forth through level changes (halflife issue [#3245](https://github.com/ValveSoftware/halflife/issues/3245)) (Thanks vasiavasiavasia95)
+* Fixed Tripmine body value being influenced by events from other weapons during deploy [#158](https://github.com/SamVanheer/halflife-updated/issues/158)
 
 ### Snark grenade
 * Fixed incorrect idle time values for Snark grenade deploy animations (halflife issue [#2495](https://github.com/ValveSoftware/halflife/issues/2495))
@@ -119,6 +127,8 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Made IsFacing non-static so it can be used in other source files
 * Fixed incorrect check for monster gag spawnflag (halflife issue [#3076](https://github.com/ValveSoftware/halflife/issues/3076))
 * Fixed CTalkMonster::RunTask not properly initializing variable (halflife issue [#3177](https://github.com/ValveSoftware/halflife/issues/3177))
+* Added keyvalue `allow_item_dropping` to control whether NPCs can drop items (Opposing Force Updated [#72](https://github.com/SamVanheer/halflife-op4-updated/issues/72))
+* Fixed NPCs being able to speak scripted_sentences while dying [#171](https://github.com/SamVanheer/halflife-updated/issues/171)
 
 ### Specific NPCs
 
@@ -136,6 +146,9 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Fixed Osprey engine damage effects showing on wrong engine (halflife issue [#3263](https://github.com/ValveSoftware/halflife/issues/3263)) (Thanks Hezus)
 * Fixed Apache not firing trigger targets (halflife issue [#3262](https://github.com/ValveSoftware/halflife/issues/3262))
 * Fixed Tentacle not interpolating (halflife issue [#3228](https://github.com/ValveSoftware/halflife/issues/3228)) (Thanks Anton)
+* Fixed Ichthyosaur restarting death sequence on save game load [#152](https://github.com/SamVanheer/halflife-updated/issues/152)
+* Fixed Alien Controllers facing in non-combat state [#155](https://github.com/SamVanheer/halflife-updated/pull/155)
+* Fixed scientist voice pitch [#156](https://github.com/SamVanheer/halflife-updated/pull/156)
 
 ## User Interface
 
@@ -156,6 +169,7 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Fixed status bar accepting out of range indices (halflife issue [#3242](https://github.com/ValveSoftware/halflife/issues/3242))
 * Show pickup icons in HUD for all weapons (halflife issue [#3137](https://github.com/ValveSoftware/halflife/issues/3137))
 * Fixed picking up weapons that give free/regenerating ammo sometimes showing weapon icon as red (halflife issue [#3250](https://github.com/ValveSoftware/halflife/issues/3250))
+* Fixed crash while parsing command menu with unsupported custom button (halflife issue [#1730](https://github.com/ValveSoftware/halflife/issues/1730))
 
 ## Other
 
@@ -213,8 +227,30 @@ Fixes for bugs introduced in beta builds are not included in this list.
 * Fixed FL_FAKECLIENT flag being cleared in some places (halflife issue [#3256](https://github.com/ValveSoftware/halflife/issues/3256))
 * Fixed Error in ServerCtrl [#135](https://github.com/SamVanheer/halflife-updated/pull/135) (Thanks fel1x-developer)
 * Pass director stufftext commands to filtered client command function (halflife issue [#1497](https://github.com/ValveSoftware/halflife/issues/1497))
-* Fixed node graphs being loaded from search paths other than GAME path [#145](https://github.com/SamVanheer/halflife-updated/issues/145)
+* Fixed node graphs being loaded from search paths other than GAMECONFIG path [#145](https://github.com/SamVanheer/halflife-updated/issues/145)
 * Fixed momentary_door restarting movement sound repeatedly when moving back to starting position (halflife issue [#3265](https://github.com/ValveSoftware/halflife/issues/3265))
+* Fixed "fullupdate" call making a HUD disappear [#147](https://github.com/SamVanheer/halflife-updated/issues/147)
+* Fixed STL Algorithm Header Errors When Included with Platform.h [#148](https://github.com/SamVanheer/halflife-updated/pull/148) (Thanks edgarbarney)
+* Fixed func_button "Sparks" spawnflag using wrong origin (halflife issue [#3269](https://github.com/ValveSoftware/halflife/issues/3269))
+* Fixed func_rot_button "X Axis" spawnflag also enabling func_button "Sparks" behavior (halflife issue [#3270](https://github.com/ValveSoftware/halflife/issues/3270))
+* Fixed second case of incorrect timebase for button sparks (halflife issue [#1681](https://github.com/ValveSoftware/halflife/issues/1681))
+* Fixed env_spark transitioning to other maps when it shouldn't (halflife issue [#3280](https://github.com/ValveSoftware/halflife/issues/3280)) 
+* Fixed ServerActivate checking for player entities incorrectly (halflife [#3282](https://github.com/ValveSoftware/halflife/issues/3282))
+* Fixed PM_TraceModel possibly returning uninitialized trace (halflife [#3283](https://github.com/ValveSoftware/halflife/issues/3283))
+* Print error message if trigger_changelevel points to itself
+* Updated smdlexp to use 3DS Max 2023 SDK [#149](https://github.com/SamVanheer/halflife-updated/pull/149)
+    * Updated to fix configuration issues so both debug and release profiles compile and don't fail when trying to copy the library to the 3DS Max plugins directory
+    * Added errors to stop compilation if the library is not built as 64 bit or if it does not use the Unicode character set (required for 3DS Max 2023 plugins)
+    * Note: plugin has not been tested. Use this plugin instead: https://knockout.chat/thread/806/1
+* Refactored env_sound code to use correct data type for room type, don't use goto to control think rate
+* Always send room_type changes to client, set room_type to 0 by default, reset room_type to 0 on map change, save room_type and restore it when loading same map (halflife issues [#1144](https://github.com/ValveSoftware/halflife/issues/1144) and [#2936](https://github.com/ValveSoftware/halflife/issues/2936))
+* Added fixes from Marphy Black's [Half-Life Fact Fixes](https://github.com/Revenant100/halflife-FactFilesFixes)
+* Try to unstuck player after level transition if stuck in the world [#165](https://github.com/SamVanheer/halflife-updated/issues/165)
+* Fixed domain errors in func_tank (halflife issue [#3303](https://github.com/ValveSoftware/halflife/issues/3303))
+* Fixed game crashing when triggering certain entities on an empty dedicated server with maxplayers 1 (halflife issue [#3307](https://github.com/ValveSoftware/halflife/issues/3307))
+    * Access world through global
+    * Access local player through helper function
+    * Removed some obsolete utility functions
 
 ## Code cleanup
 
@@ -343,6 +379,22 @@ Fixes for bugs introduced in beta builds are not included in this list.
     * Updated readme.txt for latest methods installing MFC, smdlexp and SDL2 [#140](https://github.com/SamVanheer/halflife-updated/pull/140) (Thanks fel1x-developer)
     * Removed obsolete VS6 & makefile project files from tools code [#142](https://github.com/SamVanheer/halflife-updated/issues/142)
     * Removed bsplib.h & bsplib.cpp (redundant) [#143](https://github.com/SamVanheer/halflife-updated/issues/143)
+* Added `fgd/halflife.fgd`
+* Cleaned up the Linux makefiles to remove obsolete logic and simplify the compilation process
+* Removed use of obsolete register keyword (caused compiler errors when using Clang++)
+* Added support for overriding the compiler used when using the Linux makefiles
+* Fixed the Linux makefiles not working when using Clang++ due to missing `-mno-sse` compiler flag
+* Added game icons for program icon and Steam library icon
+* Use post build event to copy dlls instead of using output directory [#167](https://github.com/SamVanheer/halflife-updated/issues/167)
+
+## Git repository changes
+
+* Added Github Actions CI configuration file based on Half-Life Unified SDK's version. Continuous Integration provides pre-built binaries for Windows and Linux. (Thanks to [JoelTroch](https://github.com/JoelTroch) for providing the original file and providing the basis for this file)
+
+## Github wiki changes
+
+* Explicitly specified the scope of the projects
+* Added links to TWHL website, Discord server, SDK setup tutorial and Half-Life Updated status thread
 
 ## Game installation
 
