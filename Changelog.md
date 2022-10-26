@@ -20,7 +20,7 @@
 * Fixed crash while parsing command menu with unsupported custom button (halflife issue [#1730](https://github.com/ValveSoftware/halflife/issues/1730))
 * Fixed NPCs being able to speak scripted_sentences while dying [#171](https://github.com/SamVanheer/halflife-updated/issues/171)
 * Fixed tripmines blowing up after loading save game in c1a3d [#172](https://github.com/SamVanheer/halflife-updated/issues/172) (Thanks λλλλλλ)
-* Fix game crashing when triggering certain entities on an empty dedicated server with maxplayers 1 (halflife issue [#3307](https://github.com/ValveSoftware/halflife/issues/3307))
+* Fixed game crashing when triggering certain entities on an empty dedicated server with maxplayers 1 (halflife issue [#3307](https://github.com/ValveSoftware/halflife/issues/3307))
     * Access world through global
     * Access local player through helper function
     * Removed some obsolete utility functions
